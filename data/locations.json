@@ -12062,6 +12062,2501 @@
         "business-hours"
       ],
       "source": "https://sfplanning.org/popos"
+    },
+    {
+      "id": "agua-fria-mariposa",
+      "type": "ghosttown",
+      "name": "Agua Fria",
+      "lat": 37.485,
+      "lng": -120.02028,
+      "location": "Mariposa County",
+      "description": "Founded 1850 · abandoned 1862 · status: barren. Truly was abandoned after a fire burnt down the town in 1866.",
+      "source": "https://en.wikipedia.org/wiki/Agua_Fria,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa",
+        "barren"
+      ]
+    },
+    {
+      "id": "agua-mansa-san-bernardino",
+      "type": "ghosttown",
+      "name": "Agua Mansa",
+      "lat": 34.04194,
+      "lng": -117.36389,
+      "location": "San Bernardino County",
+      "description": "Founded 1853 · status: barren. Declined slowly after the Great Flood of 1862.",
+      "source": "https://en.wikipedia.org/wiki/Agua_Mansa,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "barren"
+      ]
+    },
+    {
+      "id": "alma-santa-clara",
+      "type": "ghosttown",
+      "name": "Alma",
+      "lat": 37.18,
+      "lng": -121.98,
+      "location": "Santa Clara County",
+      "description": "Founded 1861 · abandoned 1952 · status: submerged. Already declined to less than 100 residents, Alma was demolished during the 1952 construction of the James J. Lenihan Dam. Currently, the few remaining structures are underneath the Lexington Reservoir and can only be seen during low water levels.",
+      "source": "https://en.wikipedia.org/wiki/Alma,_California",
+      "tags": [
+        "ghosttown",
+        "santa-clara",
+        "submerged"
+      ]
+    },
+    {
+      "id": "amboy-san-bernardino",
+      "type": "ghosttown",
+      "name": "Amboy",
+      "lat": 34.55694,
+      "lng": -115.745,
+      "location": "San Bernardino County",
+      "description": "Founded 1858 · status: semi-abandoned. declined slowly from the opening of Interstate 40",
+      "source": "https://en.wikipedia.org/wiki/Amboy,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "semi-abandoned"
+      ]
+    },
+    {
+      "id": "ashford-mill-inyo",
+      "type": "ghosttown",
+      "name": "Ashford Mill",
+      "lat": 35.91889,
+      "lng": -116.68472,
+      "location": "Inyo County",
+      "description": "Founded 1914 · status: neglected. A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Ashford_Mill,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "neglected"
+      ]
+    },
+    {
+      "id": "ash-hill-san-bernardino",
+      "type": "ghosttown",
+      "name": "Ash Hill",
+      "lat": 34.70694,
+      "lng": -116.055,
+      "location": "San Bernardino County",
+      "description": "status: neglected. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Ash_Hill,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "neglected"
+      ]
+    },
+    {
+      "id": "asphalto-kern",
+      "type": "ghosttown",
+      "name": "Asphalto",
+      "lat": 35.30472,
+      "lng": -119.60083,
+      "location": "Kern County",
+      "description": "abandoned 1932 · status: barren. A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Asphalto,_California",
+      "tags": [
+        "ghosttown",
+        "kern",
+        "barren"
+      ]
+    },
+    {
+      "id": "atolia-san-bernardino",
+      "type": "ghosttown",
+      "name": "Atolia",
+      "lat": 35.31472,
+      "lng": -117.60917,
+      "location": "San Bernardino County",
+      "description": "Founded 1906 · status: abandoned. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Atolia,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "bagdad-san-bernardino",
+      "type": "ghosttown",
+      "name": "Bagdad",
+      "lat": 34.58278,
+      "lng": -115.87556,
+      "location": "San Bernardino County",
+      "description": "Founded 1883 · abandoned 1973 · status: barren. Abandoned due to opening of Interstate 40",
+      "source": "https://en.wikipedia.org/wiki/Bagdad,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "barren"
+      ]
+    },
+    {
+      "id": "ballarat-inyo",
+      "type": "ghosttown",
+      "name": "Ballarat",
+      "lat": 36.04778,
+      "lng": -117.22333,
+      "location": "Inyo County",
+      "description": "Founded 1897 · abandoned 1968 · status: neglected. The Manson Family left graffiti here. The town became abandoned after its sole resident, who had been living there alone for five decades, died",
+      "source": "https://en.wikipedia.org/wiki/Ballarat,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "neglected"
+      ]
+    },
+    {
+      "id": "beeks-place-orange",
+      "type": "ghosttown",
+      "name": "Beeks Place",
+      "lat": 33.82049,
+      "lng": -117.63878,
+      "location": "Orange County",
+      "description": "status: abandoned. A California ghost town in Orange County.",
+      "source": "https://en.wikipedia.org/wiki/Beeks_Place",
+      "tags": [
+        "ghosttown",
+        "orange",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "belleville-san-bernardino",
+      "type": "ghosttown",
+      "name": "Belleville",
+      "lat": 34.30111,
+      "lng": -116.88417,
+      "location": "San Bernardino County",
+      "description": "Founded 1860 · status: abandoned. Slowly declined after gold deposits in the region dried up",
+      "source": "https://en.wikipedia.org/wiki/Belleville,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "bennettville-mono",
+      "type": "ghosttown",
+      "name": "Bennettville",
+      "lat": 37.9375,
+      "lng": -119.26056,
+      "location": "Mono County",
+      "description": "Founded 1860 · abandoned 1890 · status: abandoned. Abandoned after not enough silver was found in the region",
+      "source": "https://en.wikipedia.org/wiki/Bennettville,_California",
+      "tags": [
+        "ghosttown",
+        "mono",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "bend-city-inyo",
+      "type": "ghosttown",
+      "name": "Bend City",
+      "lat": 36.81917,
+      "lng": -118.13056,
+      "location": "Inyo County",
+      "description": "Founded 1863 · status: abandoned. the 1872 Owens Valley Earthquake caused the Owens River to flow away from the town, driving the last remaining residents out",
+      "source": "https://en.wikipedia.org/wiki/Bend_City,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "bestville-siskiyou",
+      "type": "ghosttown",
+      "name": "Bestville",
+      "lat": 41.3007,
+      "lng": -123.1431,
+      "location": "Siskiyou County",
+      "description": "Founded 1850 · status: barren. A California ghost town in Siskiyou County.",
+      "source": "https://en.wikipedia.org/wiki/Bestville,_California",
+      "tags": [
+        "ghosttown",
+        "siskiyou",
+        "barren"
+      ]
+    },
+    {
+      "id": "blue-mountain-city-calaveras",
+      "type": "ghosttown",
+      "name": "Blue Mountain City",
+      "lat": 38.3708,
+      "lng": -120.36642,
+      "location": "Calaveras County",
+      "description": "Founded 1863 · status: barren. A California ghost town in Calaveras County.",
+      "source": "https://en.wikipedia.org/wiki/Blue_Mountain_City,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras",
+        "barren"
+      ]
+    },
+    {
+      "id": "bodie-mono",
+      "type": "ghosttown",
+      "name": "Bodie",
+      "lat": 38.21222,
+      "lng": -119.01222,
+      "location": "Mono County",
+      "description": "Founded 1876 · status: semiabandoned. Declined slowly from mining profits decreasing since 1914",
+      "source": "https://en.wikipedia.org/wiki/Bodie,_California",
+      "tags": [
+        "ghosttown",
+        "mono",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "branson-city-san-diego",
+      "type": "ghosttown",
+      "name": "Branson City",
+      "lat": 33.07806,
+      "lng": -116.61722,
+      "location": "San Diego County",
+      "description": "Founded 1870 · status: abandoned. Abandoned due to not being able to compete with nearby Julian",
+      "source": "https://en.wikipedia.org/wiki/Branson_City,_California",
+      "tags": [
+        "ghosttown",
+        "san-diego",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "cadiz-san-bernardino",
+      "type": "ghosttown",
+      "name": "Cadiz",
+      "lat": 34.52,
+      "lng": -115.51278,
+      "location": "San Bernardino County",
+      "description": "Founded 1883 · status: neglected. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Cadiz,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "neglected"
+      ]
+    },
+    {
+      "id": "calico-san-bernardino",
+      "type": "ghosttown",
+      "name": "Calico",
+      "lat": 34.94889,
+      "lng": -116.86417,
+      "location": "San Bernardino County",
+      "description": "Founded 1881 · abandoned 1907 · status: abandoned. Abandoned due to an end to borax mining in the region",
+      "source": "https://en.wikipedia.org/wiki/Calico,_San_Bernardino_County,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "camanche-calaveras",
+      "type": "ghosttown",
+      "name": "Camanche",
+      "lat": 38.21333,
+      "lng": -120.93528,
+      "location": "Calaveras County",
+      "description": "status: submerged. Inundated by Camanche Reservoir",
+      "source": "https://en.wikipedia.org/wiki/Camanche,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras",
+        "submerged"
+      ]
+    },
+    {
+      "id": "can-on-city-trinity",
+      "type": "ghosttown",
+      "name": "Cañon City",
+      "lat": 40.83139,
+      "lng": -123.05278,
+      "location": "Trinity County",
+      "description": "Founded 1851 · abandoned 1891 · status: barren. A California ghost town in Trinity County.",
+      "source": "https://en.wikipedia.org/wiki/Canon_City,_California",
+      "tags": [
+        "ghosttown",
+        "trinity",
+        "barren"
+      ]
+    },
+    {
+      "id": "carnegie-san-joaquin",
+      "type": "ghosttown",
+      "name": "Carnegie",
+      "lat": 37.62951,
+      "lng": -121.52797,
+      "location": "San Joaquin County",
+      "description": "Founded 1902 · abandoned 1915 · status: neglected. Known as Tesla at first. Site of a coal mine and eventually brick-making factories. Slowly declined after a flood in 1911 destroyed many roads and buildings as well.",
+      "source": "https://en.wikipedia.org/wiki/Carnegie,_California",
+      "tags": [
+        "ghosttown",
+        "san-joaquin",
+        "neglected"
+      ]
+    },
+    {
+      "id": "carson-hill-calaveras",
+      "type": "ghosttown",
+      "name": "Carson Hill",
+      "lat": 38.02833,
+      "lng": -120.50667,
+      "location": "Calaveras County",
+      "description": "abandoned 1935 · status: abandoned. A California ghost town in Calaveras County.",
+      "source": "https://en.wikipedia.org/wiki/Carson_Hill,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "cat-town-mariposa",
+      "type": "ghosttown",
+      "name": "Cat Town",
+      "lat": 37.64444,
+      "lng": -120.08944,
+      "location": "Mariposa County",
+      "description": "status: barren. Gold Rush placer mining camp in Solomon Gulch",
+      "source": "https://en.wikipedia.org/wiki/Cat_Town,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa",
+        "barren"
+      ]
+    },
+    {
+      "id": "cement-solano",
+      "type": "ghosttown",
+      "name": "Cement",
+      "lat": 38.29278,
+      "lng": -121.99611,
+      "location": "Solano County",
+      "description": "Founded 1902 · abandoned 1927 · status: neglected. Slowly declined after limestone deposits in the region were depleted.",
+      "source": "https://en.wikipedia.org/wiki/Cement,_California",
+      "tags": [
+        "ghosttown",
+        "solano",
+        "neglected"
+      ]
+    },
+    {
+      "id": "cerro-gordo-inyo",
+      "type": "ghosttown",
+      "name": "Cerro Gordo",
+      "lat": 36.53771,
+      "lng": -117.795031,
+      "location": "Inyo County",
+      "description": "Founded 1866 · status: semiabandoned. One man has been living here since 2020, after everyone else left.",
+      "source": "https://en.wikipedia.org/wiki/Cerro_Gordo_Mines",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "chinquapin-mariposa",
+      "type": "ghosttown",
+      "name": "Chinquapin",
+      "lat": 37.65,
+      "lng": -119.70528,
+      "location": "Mariposa County",
+      "description": "Founded 1882 · status: semiabandoned. Still used as a rest stop and ranger station within Yosemite National Park",
+      "source": "https://en.wikipedia.org/wiki/Chinquapin,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "chloride-city-inyo",
+      "type": "ghosttown",
+      "name": "Chloride City",
+      "lat": 36.70667,
+      "lng": -116.88222,
+      "location": "Inyo County",
+      "description": "Founded 1905 · status: neglected. No longer appears on USGS maps by 1908. Accompanying Chloride Spring also served as its own, small townsite.",
+      "source": "https://en.wikipedia.org/wiki/Chloride_City,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "neglected"
+      ]
+    },
+    {
+      "id": "chrysopolis-inyo",
+      "type": "ghosttown",
+      "name": "Chrysopolis",
+      "lat": 36.96056,
+      "lng": -118.19667,
+      "location": "Inyo County",
+      "description": "Founded 1863 · abandoned 1910 · status: neglected. Abandoned after a mining boom in the region started in 1900, it went away.",
+      "source": "https://en.wikipedia.org/wiki/Chrysopolis,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "neglected"
+      ]
+    },
+    {
+      "id": "coleman-city-san-diego",
+      "type": "ghosttown",
+      "name": "Coleman City",
+      "lat": 33.08611,
+      "lng": -116.645,
+      "location": "San Diego County",
+      "description": "Founded 1870 · status: abandoned. Abandoned after depletion of gold deposits in the region. 2 structures still stood there as of 1903 according to USGS.",
+      "source": "https://en.wikipedia.org/wiki/Coleman_City,_California",
+      "tags": [
+        "ghosttown",
+        "san-diego",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "coso-inyo",
+      "type": "ghosttown",
+      "name": "Coso",
+      "lat": 36.17667,
+      "lng": -117.64694,
+      "location": "Inyo County",
+      "description": "Founded 1860 · status: barren. Town still extant in 1913.",
+      "source": "https://en.wikipedia.org/wiki/Coso_(former_settlement),_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "barren"
+      ]
+    },
+    {
+      "id": "cox-clark-trading-post-kings",
+      "type": "ghosttown",
+      "name": "Cox & Clark Trading Post",
+      "lat": 35.96898,
+      "lng": -119.93929,
+      "location": "Kings County",
+      "description": "Founded 1870 · status: barren. Does not appear on 1914 USGS map.",
+      "source": "https://en.wikipedia.org/wiki/Cox_%26_Clark_Trading_Post_and_Steamboat_Landing",
+      "tags": [
+        "ghosttown",
+        "kings",
+        "barren"
+      ]
+    },
+    {
+      "id": "cuyamaca-city-san-diego",
+      "type": "ghosttown",
+      "name": "Cuyamaca City",
+      "lat": 32.98472,
+      "lng": -116.57083,
+      "location": "San Diego County",
+      "description": "Founded 1887 · abandoned 1906 · status: abandoned. A California ghost town in San Diego County.",
+      "source": "https://en.wikipedia.org/wiki/Cuyamaca,_California",
+      "tags": [
+        "ghosttown",
+        "san-diego",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "deadwood-placer",
+      "type": "ghosttown",
+      "name": "Deadwood",
+      "lat": 39.08056,
+      "lng": -120.68944,
+      "location": "Placer County",
+      "description": "Founded 1852 · status: abandoned. Disappears from USGS maps between those years. Cemetery remains.",
+      "source": "https://en.wikipedia.org/wiki/Deadwood,_Placer_County,_California",
+      "tags": [
+        "ghosttown",
+        "placer",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "deadwood-trinity",
+      "type": "ghosttown",
+      "name": "Deadwood",
+      "lat": 40.71944,
+      "lng": -122.73361,
+      "location": "Trinity County",
+      "description": "Founded 1851 · abandoned 1915 · status: abandoned. Abandoned with the closing of the town's post office.",
+      "source": "https://en.wikipedia.org/wiki/Deadwood,_Trinity_County,_California",
+      "tags": [
+        "ghosttown",
+        "trinity",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "dedrick-trinity",
+      "type": "ghosttown",
+      "name": "Dedrick",
+      "lat": 40.86278,
+      "lng": -123.03667,
+      "location": "Trinity County",
+      "description": "Founded 1890 · status: abandoned. Seems to have still been inhabited as of 1951, per USGS.",
+      "source": "https://en.wikipedia.org/wiki/Dedrick,_California",
+      "tags": [
+        "ghosttown",
+        "trinity",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "denny-trinity",
+      "type": "ghosttown",
+      "name": "Denny",
+      "lat": 40.94389,
+      "lng": -123.38667,
+      "location": "Trinity County",
+      "description": "status: abandoned. A California ghost town in Trinity County.",
+      "source": "https://en.wikipedia.org/wiki/Denny,_California",
+      "tags": [
+        "ghosttown",
+        "trinity",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "desert-spring-kern",
+      "type": "ghosttown",
+      "name": "Desert Spring",
+      "lat": 35.27222,
+      "lng": -118.62611,
+      "location": "Kern County",
+      "description": "status: barren. A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Desert_Spring,_California",
+      "tags": [
+        "ghosttown",
+        "kern",
+        "barren"
+      ]
+    },
+    {
+      "id": "dogtown-mono",
+      "type": "ghosttown",
+      "name": "Dogtown",
+      "lat": 38.17028,
+      "lng": -119.1975,
+      "location": "Mono County",
+      "description": "Founded 1857 · status: barren. A California ghost town in Mono County.",
+      "source": "https://en.wikipedia.org/wiki/Dogtown,_Mono_County,_California",
+      "tags": [
+        "ghosttown",
+        "mono",
+        "barren"
+      ]
+    },
+    {
+      "id": "drawbridge-alameda",
+      "type": "ghosttown",
+      "name": "Drawbridge",
+      "lat": 37.465,
+      "lng": -121.97444,
+      "location": "Alameda County",
+      "description": "Founded 1876 · abandoned 1979 · status: abandoned. Population slowly declined due to the closing of nearby bridges and rampant vandalism in the town.",
+      "source": "https://en.wikipedia.org/wiki/Drawbridge,_California",
+      "tags": [
+        "ghosttown",
+        "alameda",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "dunmovin-inyo",
+      "type": "ghosttown",
+      "name": "Dunmovin",
+      "lat": 36.08861,
+      "lng": -117.96111,
+      "location": "Inyo County",
+      "description": "status: semi-abandoned. A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Dunmovin,_California",
+      "tags": [
+        "ghosttown",
+        "inyo",
+        "semi-abandoned"
+      ]
+    },
+    {
+      "id": "eagle-mountain-riverside",
+      "type": "ghosttown",
+      "name": "Eagle Mountain",
+      "lat": 33.8575,
+      "lng": -115.48722,
+      "location": "Riverside County",
+      "description": "Founded 1948 · abandoned 2003 · status: abandoned. A jailbreak at the Eagle Mountain Community Correctional Facility caused the prison to be shut down and the last population of the town to leave",
+      "source": "https://en.wikipedia.org/wiki/Eagle_Mountain,_California",
+      "tags": [
+        "ghosttown",
+        "riverside",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "eastwood-san-diego",
+      "type": "ghosttown",
+      "name": "Eastwood",
+      "lat": 33.0875,
+      "lng": -116.61111,
+      "location": "San Diego County",
+      "description": "Founded 1869 · status: barren. Failed to compete with the rapidly growing nearby town of Julian.",
+      "source": "https://en.wikipedia.org/wiki/Eastwood,_California",
+      "tags": [
+        "ghosttown",
+        "san-diego",
+        "barren"
+      ]
+    },
+    {
+      "id": "eldoradoville-los-angeles",
+      "type": "ghosttown",
+      "name": "Eldoradoville",
+      "lat": 34.2297,
+      "lng": -117.7698,
+      "location": "Los Angeles County",
+      "description": "Founded 1859 · abandoned 1862 · status: barren. Town was washed away during the Great Flood Of 1862.",
+      "source": "https://en.wikipedia.org/wiki/Eldoradoville,_California",
+      "tags": [
+        "ghosttown",
+        "los-angeles",
+        "barren"
+      ]
+    },
+    {
+      "id": "elliott-san-joaquin",
+      "type": "ghosttown",
+      "name": "Elliott",
+      "lat": 38.23472,
+      "lng": -121.18083,
+      "location": "San Joaquin County",
+      "description": "Founded 1846 · status: semiabandoned. Site still inhabited, but the town itself ceased to exist decades ago. Last labeled on USGS maps in 1953.",
+      "source": "https://en.wikipedia.org/wiki/Elliott,_California",
+      "tags": [
+        "ghosttown",
+        "san-joaquin",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "empire-city-stanislaus",
+      "type": "ghosttown",
+      "name": "Empire City",
+      "lat": 37.637317,
+      "lng": -120.902783,
+      "location": "Stanislaus County",
+      "description": "Founded 1850 · abandoned 1862 · status: barren. The town was washed away during the Great Flood of 1862.",
+      "source": "https://en.wikipedia.org/wiki/Empire_City_(California)",
+      "tags": [
+        "ghosttown",
+        "stanislaus",
+        "barren"
+      ]
+    },
+    {
+      "id": "essex-san-bernardino",
+      "type": "ghosttown",
+      "name": "Essex",
+      "lat": 34.73361,
+      "lng": -115.245,
+      "location": "San Bernardino County",
+      "description": "status: semi-abandoned. Declined slowly due to the opening of Interstate 40 as well as the remoteness of the town.",
+      "source": "https://en.wikipedia.org/wiki/Essex,_San_Bernardino_County,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "semi-abandoned"
+      ]
+    },
+    {
+      "id": "fountain-springs-tulare",
+      "type": "ghosttown",
+      "name": "Fountain Springs",
+      "lat": 35.891111,
+      "lng": -118.915556,
+      "location": "Tulare County",
+      "description": "A California ghost town in Tulare County.",
+      "source": "https://en.wikipedia.org/wiki/Fountain_Springs,_California",
+      "tags": [
+        "ghosttown",
+        "tulare"
+      ]
+    },
+    {
+      "id": "freeman-junction-kern",
+      "type": "ghosttown",
+      "name": "Freeman Junction",
+      "lat": 35.60166,
+      "lng": -117.90295,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Freeman_Junction,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "french-flat-tuolumne",
+      "type": "ghosttown",
+      "name": "French Flat",
+      "lat": 37.97222,
+      "lng": -120.47139,
+      "location": "Tuolumne County",
+      "description": "A California ghost town in Tuolumne County.",
+      "source": "https://en.wikipedia.org/wiki/French_Flat",
+      "tags": [
+        "ghosttown",
+        "tuolumne"
+      ]
+    },
+    {
+      "id": "furnace-inyo",
+      "type": "ghosttown",
+      "name": "Furnace",
+      "lat": 36.19133,
+      "lng": -116.66495,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Furnace,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "furnace-creek-inn-inyo",
+      "type": "ghosttown",
+      "name": "Furnace Creek Inn",
+      "lat": 36.45056,
+      "lng": -116.85222,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Furnace_Creek_Inn,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "garlock-kern",
+      "type": "ghosttown",
+      "name": "Garlock",
+      "lat": 35.4025,
+      "lng": -117.79,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Garlock,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "gas-point-shasta",
+      "type": "ghosttown",
+      "name": "Gas Point",
+      "lat": 40.41556,
+      "lng": -122.53444,
+      "location": "Shasta County",
+      "description": "A California ghost town in Shasta County.",
+      "source": "https://en.wikipedia.org/wiki/Gas_Point,_California",
+      "tags": [
+        "ghosttown",
+        "shasta"
+      ]
+    },
+    {
+      "id": "gibsonville-sierra",
+      "type": "ghosttown",
+      "name": "Gibsonville",
+      "lat": 39.74028,
+      "lng": -120.90889,
+      "location": "Sierra County",
+      "description": "A California ghost town in Sierra County.",
+      "source": "https://en.wikipedia.org/wiki/Gibsonville,_California",
+      "tags": [
+        "ghosttown",
+        "sierra"
+      ]
+    },
+    {
+      "id": "goffs-san-bernardino",
+      "type": "ghosttown",
+      "name": "Goffs",
+      "lat": 34.91917,
+      "lng": -115.06278,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Goffs,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "gold-town-kern",
+      "type": "ghosttown",
+      "name": "Gold Town",
+      "lat": 35.00167,
+      "lng": -118.16889,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Gold_Town,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "greasertown-calaveras",
+      "type": "ghosttown",
+      "name": "Greasertown",
+      "lat": 38.19113,
+      "lng": -120.75407,
+      "location": "Calaveras County",
+      "description": "A California ghost town in Calaveras County.",
+      "source": "https://en.wikipedia.org/wiki/Greasertown,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras"
+      ]
+    },
+    {
+      "id": "greenwater-inyo",
+      "type": "ghosttown",
+      "name": "Greenwater",
+      "lat": 36.17944,
+      "lng": -116.61639,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Greenwater,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "gerstley-inyo",
+      "type": "ghosttown",
+      "name": "Gerstley",
+      "lat": 36.0119,
+      "lng": -116.27456,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Gerstley,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "grub-gulch-madera",
+      "type": "ghosttown",
+      "name": "Grub Gulch",
+      "lat": 37.32472,
+      "lng": -119.77083,
+      "location": "Madera County",
+      "description": "A California ghost town in Madera County.",
+      "source": "https://en.wikipedia.org/wiki/Grub_Gulch,_California",
+      "tags": [
+        "ghosttown",
+        "madera"
+      ]
+    },
+    {
+      "id": "gullion-s-bar-siskiyou",
+      "type": "ghosttown",
+      "name": "Gullion's Bar",
+      "lat": 41.29667,
+      "lng": -123.36,
+      "location": "Siskiyou County",
+      "description": "A California ghost town in Siskiyou County.",
+      "source": "https://en.wikipedia.org/wiki/Gullion%27s_Bar,_California",
+      "tags": [
+        "ghosttown",
+        "siskiyou"
+      ]
+    },
+    {
+      "id": "haiwee-inyo",
+      "type": "ghosttown",
+      "name": "Haiwee",
+      "lat": 36.14667,
+      "lng": -117.97583,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Haiwee,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "hamilton-butte",
+      "type": "ghosttown",
+      "name": "Hamilton",
+      "lat": 39.45254,
+      "lng": -121.64108,
+      "location": "Butte County",
+      "description": "A California ghost town in Butte County.",
+      "source": "https://en.wikipedia.org/wiki/Hamilton,_Butte_County,_California",
+      "tags": [
+        "ghosttown",
+        "butte"
+      ]
+    },
+    {
+      "id": "hart-san-bernardino",
+      "type": "ghosttown",
+      "name": "Hart",
+      "lat": 35.28889,
+      "lng": -115.10333,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Hart,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "hatfields-camp-kern",
+      "type": "ghosttown",
+      "name": "Hatfields Camp",
+      "lat": 35.47389,
+      "lng": -117.86833,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Special:Search/Hatfields%20Camp",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "hector-san-bernardino",
+      "type": "ghosttown",
+      "name": "Hector",
+      "lat": 34.80361,
+      "lng": -116.45222,
+      "location": "San Bernardino County",
+      "description": "status: semiabandoned. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Hector,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "helena-trinity",
+      "type": "ghosttown",
+      "name": "Helena",
+      "lat": 40.77361,
+      "lng": -123.12833,
+      "location": "Trinity County",
+      "description": "A California ghost town in Trinity County.",
+      "source": "https://en.wikipedia.org/wiki/Helena,_California",
+      "tags": [
+        "ghosttown",
+        "trinity"
+      ]
+    },
+    {
+      "id": "hoboken-sacramento",
+      "type": "ghosttown",
+      "name": "Hoboken",
+      "lat": 38.55778,
+      "lng": -121.41778,
+      "location": "Sacramento County",
+      "description": "A California ghost town in Sacramento County.",
+      "source": "https://en.wikipedia.org/wiki/Norristown,_California",
+      "tags": [
+        "ghosttown",
+        "sacramento"
+      ]
+    },
+    {
+      "id": "hokokwito-mariposa",
+      "type": "ghosttown",
+      "name": "Hokokwito",
+      "lat": 37.75833,
+      "lng": -119.59528,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Hokokwito,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "holy-city-santa-clara",
+      "type": "ghosttown",
+      "name": "Holy City",
+      "lat": 37.1568904,
+      "lng": -121.9788476,
+      "location": "Santa Clara County",
+      "description": "A California ghost town in Santa Clara County.",
+      "source": "https://en.wikipedia.org/wiki/Holy_City,_California",
+      "tags": [
+        "ghosttown",
+        "santa-clara"
+      ]
+    },
+    {
+      "id": "horseshoe-bend-mariposa",
+      "type": "ghosttown",
+      "name": "Horseshoe Bend",
+      "lat": 37.67794,
+      "lng": -120.23101,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Horseshoe_Bend,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "igo-shasta",
+      "type": "ghosttown",
+      "name": "Igo",
+      "lat": 40.505556,
+      "lng": -122.541667,
+      "location": "Shasta County",
+      "description": "A California ghost town in Shasta County.",
+      "source": "https://en.wikipedia.org/wiki/Igo,_California",
+      "tags": [
+        "ghosttown",
+        "shasta"
+      ]
+    },
+    {
+      "id": "indian-gulch-mariposa",
+      "type": "ghosttown",
+      "name": "Indian Gulch",
+      "lat": 37.43944,
+      "lng": -120.19694,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Indian_Gulch,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "iowa-hill-placer",
+      "type": "ghosttown",
+      "name": "Iowa Hill",
+      "lat": 39.10861,
+      "lng": -120.85944,
+      "location": "Placer County",
+      "description": "A California ghost town in Placer County.",
+      "source": "https://en.wikipedia.org/wiki/Iowa_Hill,_California",
+      "tags": [
+        "ghosttown",
+        "placer"
+      ]
+    },
+    {
+      "id": "isabella-kern",
+      "type": "ghosttown",
+      "name": "Isabella",
+      "lat": 35.65556,
+      "lng": -118.46111,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Isabella,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "ivanpah-san-bernardino",
+      "type": "ghosttown",
+      "name": "Ivanpah",
+      "lat": 35.545,
+      "lng": -115.53528,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Ivanpah_(ghost_town),_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "jaeger-city-imperial",
+      "type": "ghosttown",
+      "name": "Jaeger City",
+      "lat": 32.73111,
+      "lng": -114.62972,
+      "location": "Imperial County",
+      "description": "A California ghost town in Imperial County.",
+      "source": "https://en.wikipedia.org/wiki/Jaeger_City,_California",
+      "tags": [
+        "ghosttown",
+        "imperial"
+      ]
+    },
+    {
+      "id": "joe-walker-town-kern",
+      "type": "ghosttown",
+      "name": "Joe Walker Town",
+      "lat": 35.42222,
+      "lng": -118.49306,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Joe_Walker_Town,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "kern-river-slough-kern",
+      "type": "ghosttown",
+      "name": "Kern River Slough",
+      "lat": 35.25972,
+      "lng": -118.9675,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Kern_River_Slough,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "kernville-kern",
+      "type": "ghosttown",
+      "name": "Kernville",
+      "lat": 35.71417,
+      "lng": -118.43667,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Kernville_(former_town),_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "kearsarge-inyo",
+      "type": "ghosttown",
+      "name": "Kearsarge",
+      "lat": 36.81,
+      "lng": -118.325,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Kearsarge_(ghost_town),_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "keeler-inyo",
+      "type": "ghosttown",
+      "name": "Keeler",
+      "lat": 36.48722,
+      "lng": -117.87389,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Keeler,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "kelso-san-bernardino",
+      "type": "ghosttown",
+      "name": "Kelso",
+      "lat": 35.0125,
+      "lng": -115.65361,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Kelso,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "kingston-kings",
+      "type": "ghosttown",
+      "name": "Kingston",
+      "lat": 36.42361,
+      "lng": -119.69389,
+      "location": "Kings County",
+      "description": "A California ghost town in Kings County.",
+      "source": "https://en.wikipedia.org/wiki/Kingston,_California",
+      "tags": [
+        "ghosttown",
+        "kings"
+      ]
+    },
+    {
+      "id": "la-panza-san-luis-obispo",
+      "type": "ghosttown",
+      "name": "La Panza",
+      "lat": 35.36111,
+      "lng": -120.21556,
+      "location": "San Luis Obispo County",
+      "description": "A California ghost town in San Luis Obispo County.",
+      "source": "https://en.wikipedia.org/wiki/La_Panza,_California",
+      "tags": [
+        "ghosttown",
+        "san-luis-obispo"
+      ]
+    },
+    {
+      "id": "lavers-crossing-kern",
+      "type": "ghosttown",
+      "name": "Lavers' Crossing",
+      "lat": 35.73667,
+      "lng": -118.72111,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Lavers%27_Crossing,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "leadfield-inyo",
+      "type": "ghosttown",
+      "name": "Leadfield",
+      "lat": 36.84667,
+      "lng": -117.05917,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Leadfield,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "lee-inyo",
+      "type": "ghosttown",
+      "name": "Lee",
+      "lat": 36.57944,
+      "lng": -116.67,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Lee,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "leliter-kern",
+      "type": "ghosttown",
+      "name": "Leliter",
+      "lat": 35.71056,
+      "lng": -117.83028,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Leliter,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "leon-riverside",
+      "type": "ghosttown",
+      "name": "Leon",
+      "lat": 33.6525,
+      "lng": -117.13556,
+      "location": "Riverside County",
+      "description": "A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/Leon,_California",
+      "tags": [
+        "ghosttown",
+        "riverside"
+      ]
+    },
+    {
+      "id": "lexington-santa-clara",
+      "type": "ghosttown",
+      "name": "Lexington",
+      "lat": 37.19639,
+      "lng": -121.98833,
+      "location": "Santa Clara County",
+      "description": "A California ghost town in Santa Clara County.",
+      "source": "https://en.wikipedia.org/wiki/Lexington,_California",
+      "tags": [
+        "ghosttown",
+        "santa-clara"
+      ]
+    },
+    {
+      "id": "lila-c-inyo",
+      "type": "ghosttown",
+      "name": "Lila C",
+      "lat": 36.24333,
+      "lng": -116.49889,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Lila_C,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "lillis-fresno",
+      "type": "ghosttown",
+      "name": "Lillis",
+      "lat": 36.43833,
+      "lng": -119.7175,
+      "location": "Fresno County",
+      "description": "A California ghost town in Fresno County.",
+      "source": "https://en.wikipedia.org/wiki/Special:Search/Lillis",
+      "tags": [
+        "ghosttown",
+        "fresno"
+      ]
+    },
+    {
+      "id": "little-cienega-los-angeles",
+      "type": "ghosttown",
+      "name": "Little Cienega",
+      "lat": 34.30167,
+      "lng": -117.83917,
+      "location": "Los Angeles County",
+      "description": "status: barren. Former resort town most recently occupied by a religious group. Remnants mostly destroyed by the Curve Fire.",
+      "source": "https://en.wikipedia.org/wiki/Little_Cienega,_California",
+      "tags": [
+        "ghosttown",
+        "los-angeles",
+        "barren"
+      ]
+    },
+    {
+      "id": "llano-del-rio-los-angeles",
+      "type": "ghosttown",
+      "name": "Llano del Rio",
+      "lat": 34.50639,
+      "lng": -117.82722,
+      "location": "Los Angeles County",
+      "description": "A California ghost town in Los Angeles County.",
+      "source": "https://en.wikipedia.org/wiki/Llano_del_Rio",
+      "tags": [
+        "ghosttown",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "lookout-city-inyo",
+      "type": "ghosttown",
+      "name": "Lookout City",
+      "lat": 36.24583,
+      "lng": -117.43472,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Lookout_City,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "ludlow-san-bernardino",
+      "type": "ghosttown",
+      "name": "Ludlow",
+      "lat": 34.72111,
+      "lng": -116.16,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Ludlow,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "lyons-station-los-angeles",
+      "type": "ghosttown",
+      "name": "Lyons Station",
+      "lat": 34.3627,
+      "lng": -118.5074,
+      "location": "Los Angeles County",
+      "description": "A California ghost town in Los Angeles County.",
+      "source": "https://en.wikipedia.org/wiki/Lyons_Station_Stagecoach_Stop",
+      "tags": [
+        "ghosttown",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "manzanar-inyo",
+      "type": "ghosttown",
+      "name": "Manzanar",
+      "lat": 36.74,
+      "lng": -118.08056,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Manzanar,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "martinez-tuolumne-county",
+      "type": "ghosttown",
+      "name": "Martinez",
+      "lat": 38.02333,
+      "lng": -120.37972,
+      "location": "Tuolumne County",
+      "description": "A California ghost town in Tuolumne County.",
+      "source": "https://en.wikipedia.org/wiki/Martinez,_Tuolumne_County,_California",
+      "tags": [
+        "ghosttown",
+        "tuolumne-county"
+      ]
+    },
+    {
+      "id": "masonic-mono",
+      "type": "ghosttown",
+      "name": "Masonic",
+      "lat": 38.3625,
+      "lng": -119.1125,
+      "location": "Mono County",
+      "description": "A California ghost town in Mono County.",
+      "source": "https://en.wikipedia.org/wiki/Masonic,_California",
+      "tags": [
+        "ghosttown",
+        "mono"
+      ]
+    },
+    {
+      "id": "melones-calaveras",
+      "type": "ghosttown",
+      "name": "Melones",
+      "lat": 38.0125,
+      "lng": -120.49861,
+      "location": "Calaveras County",
+      "description": "A California ghost town in Calaveras County.",
+      "source": "https://en.wikipedia.org/wiki/Melones,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras"
+      ]
+    },
+    {
+      "id": "mentryville-los-angeles",
+      "type": "ghosttown",
+      "name": "Mentryville",
+      "lat": 34.379,
+      "lng": -118.611,
+      "location": "Los Angeles County",
+      "description": "A California ghost town in Los Angeles County.",
+      "source": "https://en.wikipedia.org/wiki/Mentryville,_California",
+      "tags": [
+        "ghosttown",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "merced-falls-merced",
+      "type": "ghosttown",
+      "name": "Merced Falls",
+      "lat": 37.52306,
+      "lng": -120.3325,
+      "location": "Merced County",
+      "description": "A California ghost town in Merced County.",
+      "source": "https://en.wikipedia.org/wiki/Merced_Falls,_California",
+      "tags": [
+        "ghosttown",
+        "merced"
+      ]
+    },
+    {
+      "id": "mercuryville-sonoma",
+      "type": "ghosttown",
+      "name": "Mercuryville",
+      "lat": 38.77611,
+      "lng": -122.83944,
+      "location": "Sonoma County",
+      "description": "A California ghost town in Sonoma County.",
+      "source": "https://en.wikipedia.org/wiki/Mercuryville,_California",
+      "tags": [
+        "ghosttown",
+        "sonoma"
+      ]
+    },
+    {
+      "id": "midland-riverside",
+      "type": "ghosttown",
+      "name": "Midland",
+      "lat": 33.86111,
+      "lng": -114.80222,
+      "location": "Riverside County",
+      "description": "A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/Midland,_California",
+      "tags": [
+        "ghosttown",
+        "riverside"
+      ]
+    },
+    {
+      "id": "minersville-trinity",
+      "type": "ghosttown",
+      "name": "Minersville",
+      "lat": 40.85139,
+      "lng": -122.78306,
+      "location": "Trinity County",
+      "description": "A California ghost town in Trinity County.",
+      "source": "https://en.wikipedia.org/wiki/Minersville,_California",
+      "tags": [
+        "ghosttown",
+        "trinity"
+      ]
+    },
+    {
+      "id": "mount-ophir-mariposa",
+      "type": "ghosttown",
+      "name": "Mount Ophir",
+      "lat": 37.51472,
+      "lng": -120.06472,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Mount_Ophir,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "mono-mills-mono",
+      "type": "ghosttown",
+      "name": "Mono Mills",
+      "lat": 37.8875,
+      "lng": -118.95944,
+      "location": "Mono County",
+      "description": "A California ghost town in Mono County.",
+      "source": "https://en.wikipedia.org/wiki/Mono_Mills,_California",
+      "tags": [
+        "ghosttown",
+        "mono"
+      ]
+    },
+    {
+      "id": "mormon-island-sacramento",
+      "type": "ghosttown",
+      "name": "Mormon Island",
+      "lat": 38.7035,
+      "lng": -121.1174,
+      "location": "Sacramento County",
+      "description": "Founded 1848 · abandoned 1856 · status: submerged. A California ghost town in Sacramento County.",
+      "source": "https://en.wikipedia.org/wiki/Mormon_Island,_California",
+      "tags": [
+        "ghosttown",
+        "sacramento",
+        "submerged"
+      ]
+    },
+    {
+      "id": "mountain-house-kern",
+      "type": "ghosttown",
+      "name": "Mountain House",
+      "lat": 35.69186,
+      "lng": -118.91759,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Mountain_House,_Kern_County,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "muroc-kern",
+      "type": "ghosttown",
+      "name": "Muroc",
+      "lat": 34.92306,
+      "lng": -117.87222,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Muroc,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "narka-inyo",
+      "type": "ghosttown",
+      "name": "Narka",
+      "lat": 35.89778,
+      "lng": -117.90111,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Narka,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "negro-flat-siskiyou",
+      "type": "ghosttown",
+      "name": "Negro Flat",
+      "lat": 41.24194,
+      "lng": -123.28084,
+      "location": "Siskiyou County",
+      "description": "A California ghost town in Siskiyou County.",
+      "source": "https://en.wikipedia.org/wiki/Negro_Flat,_Siskiyou_County,_California",
+      "tags": [
+        "ghosttown",
+        "siskiyou"
+      ]
+    },
+    {
+      "id": "new-almaden-santa-clara",
+      "type": "ghosttown",
+      "name": "New Almaden",
+      "lat": 37.18,
+      "lng": -121.83556,
+      "location": "Santa Clara County",
+      "description": "A California ghost town in Santa Clara County.",
+      "source": "https://en.wikipedia.org/wiki/New_Almaden",
+      "tags": [
+        "ghosttown",
+        "santa-clara"
+      ]
+    },
+    {
+      "id": "new-idria-san-benito",
+      "type": "ghosttown",
+      "name": "New Idria",
+      "lat": 36.41694,
+      "lng": -120.67444,
+      "location": "San Benito County",
+      "description": "A California ghost town in San Benito County.",
+      "source": "https://en.wikipedia.org/wiki/New_Idria,_California",
+      "tags": [
+        "ghosttown",
+        "san-benito"
+      ]
+    },
+    {
+      "id": "newtown-mariposa",
+      "type": "ghosttown",
+      "name": "Newtown",
+      "lat": 37.70333,
+      "lng": -120.19194,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Newtown,_Mariposa_County,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "noonday-camp-inyo",
+      "type": "ghosttown",
+      "name": "Noonday Camp",
+      "lat": 35.81083,
+      "lng": -116.10417,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Noonday_Camp,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "norristown-sacramento",
+      "type": "ghosttown",
+      "name": "Norristown",
+      "lat": 38.55778,
+      "lng": -121.41778,
+      "location": "Sacramento County",
+      "description": "A California ghost town in Sacramento County.",
+      "source": "https://en.wikipedia.org/wiki/Norristown,_California",
+      "tags": [
+        "ghosttown",
+        "sacramento"
+      ]
+    },
+    {
+      "id": "north-muroc-kern",
+      "type": "ghosttown",
+      "name": "North Muroc",
+      "lat": 35.005,
+      "lng": -117.81889,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/North_Muroc,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "north-shore-riverside",
+      "type": "ghosttown",
+      "name": "North Shore",
+      "lat": 33.51278,
+      "lng": -115.92722,
+      "location": "Riverside County",
+      "description": "A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/North_Shore,_California",
+      "tags": [
+        "ghosttown",
+        "riverside"
+      ]
+    },
+    {
+      "id": "nortonville-contra-costa",
+      "type": "ghosttown",
+      "name": "Nortonville",
+      "lat": 37.95778,
+      "lng": -121.88056,
+      "location": "Contra Costa County",
+      "description": "A California ghost town in Contra Costa County.",
+      "source": "https://en.wikipedia.org/wiki/Nortonville,_California",
+      "tags": [
+        "ghosttown",
+        "contra-costa"
+      ]
+    },
+    {
+      "id": "olig-kern",
+      "type": "ghosttown",
+      "name": "Olig",
+      "lat": 35.325,
+      "lng": -119.65639,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Olig,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "oregon-city-butte",
+      "type": "ghosttown",
+      "name": "Oregon City",
+      "lat": 39.59389,
+      "lng": -121.52944,
+      "location": "Butte County",
+      "description": "A California ghost town in Butte County.",
+      "source": "https://en.wikipedia.org/wiki/Oregon_City,_California",
+      "tags": [
+        "ghosttown",
+        "butte"
+      ]
+    },
+    {
+      "id": "owensville-inyo",
+      "type": "ghosttown",
+      "name": "Owensville",
+      "lat": 37.40083,
+      "lng": -118.34556,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Owensville,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "panamint-city-inyo",
+      "type": "ghosttown",
+      "name": "Panamint City",
+      "lat": 36.11833,
+      "lng": -117.09528,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Panamint_City,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "pasinogna-san-bernardino",
+      "type": "ghosttown",
+      "name": "Pasinogna",
+      "lat": 33.99,
+      "lng": -117.7175,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Pasinogna,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "petersburg-kern",
+      "type": "ghosttown",
+      "name": "Petersburg",
+      "lat": 35.6025,
+      "lng": -118.60361,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Petersburg,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "picacho-imperial",
+      "type": "ghosttown",
+      "name": "Picacho",
+      "lat": 33.02306,
+      "lng": -114.61111,
+      "location": "Imperial County",
+      "description": "A California ghost town in Imperial County.",
+      "source": "https://en.wikipedia.org/wiki/Picacho,_California",
+      "tags": [
+        "ghosttown",
+        "imperial"
+      ]
+    },
+    {
+      "id": "pinacate-riverside",
+      "type": "ghosttown",
+      "name": "Pinacate",
+      "lat": 33.76,
+      "lng": -117.23333,
+      "location": "Riverside County",
+      "description": "A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/Pinacate,_California",
+      "tags": [
+        "ghosttown",
+        "riverside"
+      ]
+    },
+    {
+      "id": "port-chicago-contra-costa",
+      "type": "ghosttown",
+      "name": "Port Chicago",
+      "lat": 38.04611,
+      "lng": -122.02083,
+      "location": "Contra Costa County",
+      "description": "A California ghost town in Contra Costa County.",
+      "source": "https://en.wikipedia.org/wiki/Port_Chicago,_California",
+      "tags": [
+        "ghosttown",
+        "contra-costa"
+      ]
+    },
+    {
+      "id": "providence-san-bernardino",
+      "type": "ghosttown",
+      "name": "Providence",
+      "lat": 34.98028,
+      "lng": -115.50528,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Providence,_San_Bernardino_County,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "purissima-san-mateo",
+      "type": "ghosttown",
+      "name": "Purissima",
+      "lat": 37.40306,
+      "lng": -122.41694,
+      "location": "San Mateo County",
+      "description": "Founded 1868 · status: barren. Declined slowly due to declined of Redwood Lumber industry, and failure of the Ocean Shore Railroad",
+      "source": "https://en.wikipedia.org/wiki/Purissima,_California",
+      "tags": [
+        "ghosttown",
+        "san-mateo",
+        "barren"
+      ]
+    },
+    {
+      "id": "quartzburg-mariposa",
+      "type": "ghosttown",
+      "name": "Quartzburg",
+      "lat": 37.53944,
+      "lng": -120.20444,
+      "location": "Mariposa County",
+      "description": "A California ghost town in Mariposa County.",
+      "source": "https://en.wikipedia.org/wiki/Quartzburg,_Mariposa_County,_California",
+      "tags": [
+        "ghosttown",
+        "mariposa"
+      ]
+    },
+    {
+      "id": "ragtown-san-bernardino",
+      "type": "ghosttown",
+      "name": "Ragtown",
+      "lat": 34.66,
+      "lng": -116.15083,
+      "location": "San Bernardino County",
+      "description": "status: barren. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Ragtown,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "barren"
+      ]
+    },
+    {
+      "id": "reefer-city-kern",
+      "type": "ghosttown",
+      "name": "Reefer City",
+      "lat": 35.00583,
+      "lng": -118.185,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Reefer_City,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "reilly-inyo",
+      "type": "ghosttown",
+      "name": "Reilly",
+      "lat": 36.00694,
+      "lng": -117.36889,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Reilly,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "rice-san-bernardino",
+      "type": "ghosttown",
+      "name": "Rice",
+      "lat": 34.08361,
+      "lng": -114.84972,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Rice,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "rio-bravo-kern",
+      "type": "ghosttown",
+      "name": "Rio Bravo",
+      "lat": 35.29684,
+      "lng": -119.05678,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Rio_Bravo_(former_settlement),_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "sablon-san-bernardino",
+      "type": "ghosttown",
+      "name": "Sablon",
+      "lat": 34.17472,
+      "lng": -114.99417,
+      "location": "San Bernardino County",
+      "description": "Founded 1909 · status: barren. A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Sablon,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "barren"
+      ]
+    },
+    {
+      "id": "san-carlos-inyo",
+      "type": "ghosttown",
+      "name": "San Carlos",
+      "lat": 36.80389,
+      "lng": -118.12611,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/San_Carlos,_Inyo_County,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "san-joaquin-city-san-joaquin",
+      "type": "ghosttown",
+      "name": "San Joaquin City",
+      "lat": 37.67,
+      "lng": -121.26611,
+      "location": "San Joaquin County",
+      "description": "A California ghost town in San Joaquin County.",
+      "source": "https://en.wikipedia.org/wiki/San_Joaquin_City,_California",
+      "tags": [
+        "ghosttown",
+        "san-joaquin"
+      ]
+    },
+    {
+      "id": "salmon-falls-el-dorado",
+      "type": "ghosttown",
+      "name": "Salmon Falls",
+      "lat": 38.75806,
+      "lng": -121.05833,
+      "location": "El Dorado County",
+      "description": "Founded 1850 · abandoned 1950s · status: submerged. California State Historical Marker #571",
+      "source": "https://en.wikipedia.org/wiki/Salmon_Falls,_California",
+      "tags": [
+        "ghosttown",
+        "el-dorado",
+        "submerged"
+      ]
+    },
+    {
+      "id": "saltus-san-bernardino",
+      "type": "ghosttown",
+      "name": "Saltus",
+      "lat": 34.54083,
+      "lng": -115.68889,
+      "location": "San Bernardino County",
+      "description": "status: abandoned. Supported salt evaporation. Notable for an unverified claim to the hottest temperature ever recorded.",
+      "source": "https://en.wikipedia.org/wiki/Saltus,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "abandoned"
+      ]
+    },
+    {
+      "id": "sawmill-flat-tuolumne",
+      "type": "ghosttown",
+      "name": "Sawmill Flat",
+      "lat": 38.02056,
+      "lng": -120.38083,
+      "location": "Tuolumne County",
+      "description": "A California ghost town in Tuolumne County.",
+      "source": "https://en.wikipedia.org/wiki/Sawmill_Flat_(Tuolumne_County,_California)",
+      "tags": [
+        "ghosttown",
+        "tuolumne"
+      ]
+    },
+    {
+      "id": "schwaub-inyo",
+      "type": "ghosttown",
+      "name": "Schwaub",
+      "lat": 36.50556,
+      "lng": -116.72361,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Schwaub,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "scovern-hot-springs-kern",
+      "type": "ghosttown",
+      "name": "Scovern Hot Springs",
+      "lat": 35.62139,
+      "lng": -118.47417,
+      "location": "Kern County",
+      "description": "A California ghost town in Kern County.",
+      "source": "https://en.wikipedia.org/wiki/Scovern_Hot_Springs,_California",
+      "tags": [
+        "ghosttown",
+        "kern"
+      ]
+    },
+    {
+      "id": "second-garrotte-tuolumne",
+      "type": "ghosttown",
+      "name": "Second Garrotte",
+      "lat": 37.825,
+      "lng": -120.1975,
+      "location": "Tuolumne County",
+      "description": "A California ghost town in Tuolumne County.",
+      "source": "https://en.wikipedia.org/wiki/Second_Garrotte",
+      "tags": [
+        "ghosttown",
+        "tuolumne"
+      ]
+    },
+    {
+      "id": "seneca-plumas",
+      "type": "ghosttown",
+      "name": "Seneca",
+      "lat": 40.11056,
+      "lng": -121.08472,
+      "location": "Plumas County",
+      "description": "A California ghost town in Plumas County.",
+      "source": "https://en.wikipedia.org/wiki/Seneca,_California",
+      "tags": [
+        "ghosttown",
+        "plumas"
+      ]
+    },
+    {
+      "id": "shasta-shasta",
+      "type": "ghosttown",
+      "name": "Shasta",
+      "lat": 40.59222,
+      "lng": -122.47778,
+      "location": "Shasta County",
+      "description": "A California ghost town in Shasta County.",
+      "source": "https://en.wikipedia.org/wiki/Shasta,_California",
+      "tags": [
+        "ghosttown",
+        "shasta"
+      ]
+    },
+    {
+      "id": "siberia-san-bernardino",
+      "type": "ghosttown",
+      "name": "Siberia",
+      "lat": 34.62667,
+      "lng": -115.98583,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Siberia,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "silver-city-tulare",
+      "type": "ghosttown",
+      "name": "Silver City",
+      "lat": 36.46389,
+      "lng": -118.65083,
+      "location": "Tulare County",
+      "description": "A California ghost town in Tulare County.",
+      "source": "https://en.wikipedia.org/wiki/Silver_City,_California",
+      "tags": [
+        "ghosttown",
+        "tulare"
+      ]
+    },
+    {
+      "id": "silver-lake-san-bernardino",
+      "type": "ghosttown",
+      "name": "Silver Lake",
+      "lat": 35.37111,
+      "lng": -116.115,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Silver_Lake,_San_Bernardino_County,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "skidoo-inyo",
+      "type": "ghosttown",
+      "name": "Skidoo",
+      "lat": 36.43556,
+      "lng": -117.1475,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Skidoo,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "sodan-inyo",
+      "type": "ghosttown",
+      "name": "Sodan",
+      "lat": 35.92111,
+      "lng": -117.90278,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Sodan,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "stedman-san-bernardino",
+      "type": "ghosttown",
+      "name": "Stedman",
+      "lat": 34.62917,
+      "lng": -116.17028,
+      "location": "San Bernardino County",
+      "description": "Founded 1898 · abandoned 1930s · status: neglected. Abandoned when the Bagdad-Chase Mine went into receivership.",
+      "source": "https://en.wikipedia.org/wiki/Stedman,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino",
+        "neglected"
+      ]
+    },
+    {
+      "id": "styx-riverside",
+      "type": "ghosttown",
+      "name": "Styx",
+      "lat": 33.87806,
+      "lng": -114.795,
+      "location": "Riverside County",
+      "description": "status: semiabandoned. A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/Styx,_California",
+      "tags": [
+        "ghosttown",
+        "riverside",
+        "semiabandoned"
+      ]
+    },
+    {
+      "id": "sunland-inyo",
+      "type": "ghosttown",
+      "name": "Sunland",
+      "lat": 37.3325,
+      "lng": -118.40444,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Sunland,_Inyo_County,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "swansea-inyo",
+      "type": "ghosttown",
+      "name": "Swansea",
+      "lat": 36.52472,
+      "lng": -117.90389,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Swansea,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
+    },
+    {
+      "id": "telegraph-city-calaveras",
+      "type": "ghosttown",
+      "name": "Telegraph City",
+      "lat": 37.934444,
+      "lng": -120.74,
+      "location": "Calaveras County",
+      "description": "Founded 1860 · status: neglected. A California ghost town in Calaveras County.",
+      "source": "https://en.wikipedia.org/wiki/Telegraph_City,_California",
+      "tags": [
+        "ghosttown",
+        "calaveras",
+        "neglected"
+      ]
+    },
+    {
+      "id": "terra-cotta-riverside",
+      "type": "ghosttown",
+      "name": "Terra Cotta",
+      "lat": 33.70306,
+      "lng": -117.37472,
+      "location": "Riverside County",
+      "description": "A California ghost town in Riverside County.",
+      "source": "https://en.wikipedia.org/wiki/Terra_Cotta,_California",
+      "tags": [
+        "ghosttown",
+        "riverside"
+      ]
+    },
+    {
+      "id": "timbuctoo-yuba",
+      "type": "ghosttown",
+      "name": "Timbuctoo",
+      "lat": 39.21694,
+      "lng": -121.31861,
+      "location": "Yuba County",
+      "description": "A California ghost town in Yuba County.",
+      "source": "https://en.wikipedia.org/wiki/Timbuctoo,_California",
+      "tags": [
+        "ghosttown",
+        "yuba"
+      ]
+    },
+    {
+      "id": "vaca-adobe-kings",
+      "type": "ghosttown",
+      "name": "Vaca Adobe",
+      "lat": 36.05222,
+      "lng": -119.96435,
+      "location": "Kings County",
+      "description": "A California ghost town in Kings County.",
+      "source": "https://en.wikipedia.org/wiki/Vaca_Adobe",
+      "tags": [
+        "ghosttown",
+        "kings"
+      ]
+    },
+    {
+      "id": "vallecito-san-diego",
+      "type": "ghosttown",
+      "name": "Vallecito",
+      "lat": 32.97611,
+      "lng": -116.35028,
+      "location": "San Diego County",
+      "description": "A California ghost town in San Diego County.",
+      "source": "https://en.wikipedia.org/wiki/Vallecito,_San_Diego_County,_California",
+      "tags": [
+        "ghosttown",
+        "san-diego"
+      ]
+    },
+    {
+      "id": "valley-wells-san-bernardino",
+      "type": "ghosttown",
+      "name": "Valley Wells",
+      "lat": 35.82833,
+      "lng": -117.33167,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Valley_Wells,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "vanderbilt-san-bernardino",
+      "type": "ghosttown",
+      "name": "Vanderbilt",
+      "lat": 35.32722,
+      "lng": -115.24972,
+      "location": "San Bernardino County",
+      "description": "A California ghost town in San Bernardino County.",
+      "source": "https://en.wikipedia.org/wiki/Vanderbilt,_California",
+      "tags": [
+        "ghosttown",
+        "san-bernardino"
+      ]
+    },
+    {
+      "id": "westville-placer",
+      "type": "ghosttown",
+      "name": "Westville",
+      "lat": 39.175,
+      "lng": -120.64806,
+      "location": "Placer County",
+      "description": "A California ghost town in Placer County.",
+      "source": "https://en.wikipedia.org/wiki/Westville,_California",
+      "tags": [
+        "ghosttown",
+        "placer"
+      ]
+    },
+    {
+      "id": "wingo-sonoma",
+      "type": "ghosttown",
+      "name": "Wingo",
+      "lat": 38.20917,
+      "lng": -122.42667,
+      "location": "Sonoma County",
+      "description": "A California ghost town in Sonoma County.",
+      "source": "https://en.wikipedia.org/wiki/Wingo,_California",
+      "tags": [
+        "ghosttown",
+        "sonoma"
+      ]
+    },
+    {
+      "id": "woolsey-flat-nevada",
+      "type": "ghosttown",
+      "name": "Woolsey Flat",
+      "lat": 39.41139,
+      "lng": -120.86806,
+      "location": "Nevada County",
+      "description": "A California ghost town in Nevada County.",
+      "source": "https://en.wikipedia.org/wiki/Woolsey_Flat,_California",
+      "tags": [
+        "ghosttown",
+        "nevada"
+      ]
+    },
+    {
+      "id": "wrights-santa-clara",
+      "type": "ghosttown",
+      "name": "Wrights",
+      "lat": 37.13917,
+      "lng": -121.94694,
+      "location": "Santa Clara County",
+      "description": "A California ghost town in Santa Clara County.",
+      "source": "https://en.wikipedia.org/wiki/Wrights,_California",
+      "tags": [
+        "ghosttown",
+        "santa-clara"
+      ]
+    },
+    {
+      "id": "you-bet-nevada",
+      "type": "ghosttown",
+      "name": "You Bet",
+      "lat": 39.20917,
+      "lng": -120.9,
+      "location": "Nevada County",
+      "description": "A gold mining town",
+      "source": "https://en.wikipedia.org/wiki/You_Bet,_California",
+      "tags": [
+        "ghosttown",
+        "nevada"
+      ]
+    },
+    {
+      "id": "zurich-inyo",
+      "type": "ghosttown",
+      "name": "Zurich",
+      "lat": 37.18278,
+      "lng": -118.26,
+      "location": "Inyo County",
+      "description": "A California ghost town in Inyo County.",
+      "source": "https://en.wikipedia.org/wiki/Zurich,_California",
+      "tags": [
+        "ghosttown",
+        "inyo"
+      ]
     }
   ]
 }
