@@ -112,10 +112,7 @@ async function main() {
 }
 
 // Guard: run main() when executed directly (node fetch-ghost-towns.mjs).
-// Use fileURLToPath to handle percent-encoding and symlink differences.
 import { fileURLToPath } from "node:url";
-const thisFile = fileURLToPath(import.meta.url);
-const argv1 = process.argv[1] ? fileURLToPath(new URL(`file://${process.argv[1]}`).href) : null;
-if (argv1 === thisFile) {
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   main().catch(e => { console.error(e); process.exit(1); });
 }
