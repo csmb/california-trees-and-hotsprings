@@ -750,7 +750,10 @@ async function loadLocations() {
   const res = await fetch('data/locations.json');
   if (!res.ok) throw new Error(`Failed to load locations.json: ${res.status}`);
   const data = await res.json();
-  return data.locations || [];
+  // `ghosttown` entries live in locations.json for the California Companion iOS
+  // app; this web map has no marker/filter for them (they'd fall through to
+  // hot-spring pins), so drop them at load. See AGENTS.md.
+  return (data.locations || []).filter(loc => loc.type !== 'ghosttown');
 }
 
 /**
