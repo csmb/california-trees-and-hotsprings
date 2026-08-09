@@ -1,0 +1,110 @@
+[
+  {
+    "id": "deep-creek",
+    "access": "public",
+    "accessNote": "The springs sit downstream of the stretch of Deep Creek the Forest Service has closed through June 2027, so the desert-side trails still reach them (the Bowen Ranch shortcut is private and charges day-use) — check San Bernardino NF alerts before hiking in.",
+    "source": "fs.usda.gov SBNF order 05-12-52-25-02 text + Exhibit A closure map (closed reach ends at Devils Hole TH, upstream of the springs), checked 2026-08-08"
+  },
+  {
+    "id": "travertine",
+    "access": "public",
+    "accessNote": "Free BLM soaking pools at the end of a short dirt road outside Bridgeport, open year-round apart from occasional week-long closures for tribal ceremonial use — worth a glance at BLM Bishop announcements before a long drive.",
+    "source": "blm.gov Bishop FO announcement + Travertine ACEC ceremonial closure orders (2024, 2025 — both expired), checked 2026-08-08"
+  },
+  {
+    "id": "buckeye",
+    "access": "public",
+    "accessNote": "Free, undeveloped creekside pools on Humboldt-Toiyabe National Forest land near Bridgeport, reached by a few miles of dirt road and a steep short path down — open whenever the road is passable, which winter often decides.",
+    "source": "Humboldt-Toiyabe NF land, no closure on file; Mono County rec pages + multiple 2026 guides, checked 2026-08-08"
+  },
+  {
+    "id": "wild-willys",
+    "access": "public",
+    "accessNote": "Free BLM springs on the Long Valley plateau east of Mammoth, a quarter-mile boardwalk stroll from the dirt-road parking area, with road conditions the only usual obstacle.",
+    "source": "blm.gov Bishop FO press pages + 2026 guides showing active access, checked 2026-08-08"
+  },
+  {
+    "id": "saline-valley",
+    "access": "public",
+    "accessNote": "The tubs and primitive campground are open in Death Valley's backcountry — a park entrance pass applies, and the long washboard Saline Valley Road demands a rugged high-clearance vehicle and a check of NPS road conditions first.",
+    "source": "nps.gov DEVA conditions page (campground listed open, updated 2026-08-05) + Saline/Eureka reopening release, checked 2026-08-08"
+  },
+  {
+    "id": "hot-creek",
+    "access": "closed",
+    "accessNote": "The geologic site welcomes day-use visitors on the overlook paths, but entering the scalding, unpredictable water is prohibited by forest order — this one is for looking, not soaking.",
+    "source": "fs.usda.gov Inyo NF Hot Creek rec page + closure order effective through 2026-12-31, checked 2026-08-08"
+  },
+  {
+    "id": "keoughs",
+    "access": "public",
+    "accessNote": "Free rock-dammed soaking pools on public land in the warm ditch just downstream of the separate Keough's Hot Springs resort, which charges for its developed pool next door.",
+    "source": "no BLM Bishop FO closure orders found; current hot-springs guides (ultimatehotspringsguide.com, daytrippen.com), checked 2026-08-08"
+  },
+  {
+    "id": "gaviota",
+    "access": "public",
+    "accessNote": "A gentle one-mile hike from the Gaviota State Park trailhead reaches the warm pools; the park charges a day-use parking fee and the gate closes at sunset.",
+    "source": "parks.ca.gov Gaviota SP page (open, day-use 7am-sunset, vehicle fee listed), checked 2026-08-08"
+  },
+  {
+    "id": "sespe",
+    "access": "public",
+    "accessNote": "Free and open inside the Sespe Wilderness but seriously remote — a 16-20 mile round-trip backpack, and the adjacent Sespe Condor Sanctuary remains closed to all entry.",
+    "source": "fs.usda.gov Los Padres NF alerts page (no trail closures; condor sanctuary closure order eff. 2025-10-22 is a separate area), checked 2026-08-08"
+  },
+  {
+    "id": "remington",
+    "access": "public",
+    "accessNote": "The volunteer-tended riverside tubs remain open via a short steep trail off Kern Canyon Road — don't confuse them with nearby Miracle Hot Springs, which is closed.",
+    "source": "fs.usda.gov Sequoia NF Remington Hot Springs Trail #32E66 page (open, no alerts; land manager is Sequoia NF, not BLM), checked 2026-08-08"
+  },
+  {
+    "id": "miracle",
+    "access": "closed",
+    "accessNote": "Closed by Forest Service order through February 2028 after repeated drownings — the tubs were demolished and both entry and roadside parking are prohibited.",
+    "source": "fs.usda.gov Sequoia NF closure order 0513/26/01 (2026-01-31 through 2028-02-01), checked 2026-08-08"
+  },
+  {
+    "id": "mono",
+    "access": "public",
+    "accessNote": "Free natural tubs dot the riverbank on national forest land across from the seasonal resort (which offers a paid bathhouse); Kaiser Pass Road is only open roughly late May through late October.",
+    "source": "monohotsprings.com (2026 season May 22-Oct 26) + fs.usda.gov Sierra NF recreation pages, checked 2026-08-08"
+  },
+  {
+    "id": "grover",
+    "access": "fee",
+    "accessNote": "The park's hot-springs pool complex is open again, currently Friday through Monday, with pool admission tickets sold at the park first-come, first-served.",
+    "source": "parks.ca.gov Grover Hot Springs page (page_id=508), checked 2026-08-08"
+  },
+  {
+    "id": "vichy",
+    "access": "fee",
+    "accessNote": "This historic private resort opens its champagne mineral baths, pools, and 700 acres of trails to the public with day passes, though holiday periods limit day-use hours.",
+    "source": "vichysprings.com/day-use, checked 2026-08-08"
+  },
+  {
+    "id": "calistoga-geyser",
+    "access": "fee",
+    "accessNote": "A commercial roadside attraction open year-round with paid admission to watch the geyser erupt — this one is for viewing, not soaking.",
+    "source": "oldfaithfulgeyser.com official ticketing (SimpleTix), open 365 days, checked 2026-08-08"
+  },
+  {
+    "id": "benton",
+    "access": "private",
+    "accessNote": "The historic inn and campground pipe the springs to private tubs reserved for overnight guests — rooms, houses, and tub-side campsites — with no drop-in day soaking.",
+    "source": "bentonhotsprings.us plus 2026 guides confirming overnight-guests-only tubs, checked 2026-08-08"
+  },
+  {
+    "id": "tecopa",
+    "access": "fee",
+    "accessNote": "Inyo County's bathhouse and campground, now run by a concessionaire, charge day-use and camping fees — county code makes the gender-separated baths clothing-free — and several private resorts in town offer their own pools.",
+    "source": "inyocounty.us Tecopa Park & Campground page + concessionaire price list, checked 2026-08-08"
+  },
+  {
+    "id": "esalen",
+    "access": "private",
+    "accessNote": "The cliffside baths are reserved for Esalen workshop and overnight guests, and reservations for the famous 1–3 AM public night bathing are currently closed.",
+    "source": "esalen.org/contact ('Reservations for night bathing are currently closed') + esalen.org notice-of-repairs, checked 2026-08-08"
+  }
+]
