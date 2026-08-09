@@ -1,0 +1,2066 @@
+{
+  "deep-creek": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "San Bernardino National Forest",
+    "pubAccess": "OA"
+  },
+  "travertine": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "buckeye": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Toiyabe National Forest",
+    "pubAccess": "OA"
+  },
+  "wild-willys": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "saline-valley": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "hot-creek": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "keoughs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Bishop Park",
+    "pubAccess": "OA"
+  },
+  "gaviota": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "Gaviota State Park",
+    "pubAccess": "OA"
+  },
+  "sespe": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "remington": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bakersfield Field Office",
+    "pubAccess": "OA"
+  },
+  "miracle": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Hot Springs Valley Wetlands",
+    "pubAccess": "OA"
+  },
+  "mono": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sierra National Forest",
+    "pubAccess": "OA"
+  },
+  "grover": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Toiyabe National Forest",
+    "pubAccess": "OA"
+  },
+  "vichy": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "calistoga-geyser": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "OTHS",
+    "managerType": "STAT",
+    "unit": "Unnamed site - California Department of General Services",
+    "pubAccess": "XA"
+  },
+  "benton": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "tecopa": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Barstow Field Office",
+    "pubAccess": "OA"
+  },
+  "esalen": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "wister-mud-pot": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Salton Sea - Irrigation District",
+    "pubAccess": "OA"
+  },
+  "sulphur-hot-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Eolian Dunes Preserve",
+    "pubAccess": "OA"
+  },
+  "paradise-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Superior-Cronese Area of Critical Environmental Concern",
+    "pubAccess": "OA"
+  },
+  "yates-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "grapevine-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "soda-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "South Sierra Roadless Area",
+    "pubAccess": "OA"
+  },
+  "lakeview-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mud-pots": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "SFW",
+    "managerType": "STAT",
+    "unit": "Imperial Wildlife Area",
+    "pubAccess": "OA"
+  },
+  "mud-pots-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Salton Sea - Irrigation District",
+    "pubAccess": "OA"
+  },
+  "hoods-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Cooley Ranch",
+    "pubAccess": "XA"
+  },
+  "agua-caliente-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "Anza-Borrego Desert State Park",
+    "pubAccess": "OA"
+  },
+  "jacumba-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "stinking-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "soboda-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "TRIB",
+    "managerType": "TRIB",
+    "unit": "Soboba Off-Reservation Trust Land",
+    "pubAccess": "UK"
+  },
+  "paso-robles-artesian-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "nevares-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "wheeler-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "palm-springs-agua-caliente-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "TRIB",
+    "managerType": "TRIB",
+    "unit": "Agua Caliente Indian Reservation",
+    "pubAccess": "UK"
+  },
+  "orrs-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "squaw-baths": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "FWS",
+    "managerType": "FED",
+    "unit": "Farm Service Agency Interest Of Ca",
+    "pubAccess": "XA"
+  },
+  "crabtree-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "gilroy-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "Henry W. Coe State Park",
+    "pubAccess": "OA"
+  },
+  "indian-valley-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "willett-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "horseshoe-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "anderson-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "kern-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Sequoia National Park",
+    "pubAccess": "OA"
+  },
+  "matilija-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "eden-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "blaney-meadows-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sierra National Forest",
+    "pubAccess": "OA"
+  },
+  "lower-warm-springs-saline-valley": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "fish-creek-hot-springs-iva-bell": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sierra National Forest",
+    "pubAccess": "OA"
+  },
+  "san-marcos-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "point-arena-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Garcia River Forest",
+    "pubAccess": "XA"
+  },
+  "campbell-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Tahoe National Forest",
+    "pubAccess": "OA"
+  },
+  "highland-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "delonegha-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sequoia National Forest",
+    "pubAccess": "OA"
+  },
+  "blank-spring-manzanita-mine-sprs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "coalinga-mineral-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SFW",
+    "managerType": "STAT",
+    "unit": "Coalinga Mineral Springs Public Access",
+    "pubAccess": "OA"
+  },
+  "fort-bidwell-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "TRIB",
+    "managerType": "TRIB",
+    "unit": "Fort Bidwell Reservation",
+    "pubAccess": "UK"
+  },
+  "howard-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "the-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "hot-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bakersfield Field Office",
+    "pubAccess": "OA"
+  },
+  "democrat-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sequoia National Forest",
+    "pubAccess": "OA"
+  },
+  "whites-point-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Marilyn Ryan Sunset Point Park",
+    "pubAccess": "OA"
+  },
+  "reds-meadow-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "temecula-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Creekside Village Green Park",
+    "pubAccess": "OA"
+  },
+  "gilman-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Potrero Area of Critical Environmental Concern",
+    "pubAccess": "OA"
+  },
+  "montecito-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "miracle-hot-sprs-hobo-hot-sprs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Sequoia National Forest",
+    "pubAccess": "OA"
+  },
+  "mercey-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "sulphur-creek": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "palm-spring-saline-valley": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "wild-willies": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "san-juan-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CNTY",
+    "managerType": "LOC",
+    "unit": "Ronald W. Caspers Wilderness Park",
+    "pubAccess": "OA"
+  },
+  "harbin-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "slates-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NOAA",
+    "managerType": "FED",
+    "unit": "Monterey Bay National Marine Sanctuary",
+    "pubAccess": "OA"
+  },
+  "california-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Giant Sequoia National Monument",
+    "pubAccess": "OA"
+  },
+  "stingleys-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "keough-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "jordan-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "vickers-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "wrenden-hot-sprs-elsinore-hot-sprs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "seigler-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "glen-ivy-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "brockway-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Tahoe National Forest",
+    "pubAccess": "OA"
+  },
+  "murrietta-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "scovern-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Hot Springs Valley Wetlands",
+    "pubAccess": "OA"
+  },
+  "big-caliente": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Diable Roadless Area",
+    "pubAccess": "OA"
+  },
+  "dehy-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "skaggs-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USACE",
+    "managerType": "FED",
+    "unit": "Lake Sonoma",
+    "pubAccess": "OA"
+  },
+  "hot-springs-menlo-baths": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "hunt-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "warner-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "jones-fountain-of-life-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Sulphur Creek",
+    "pubAccess": "XA"
+  },
+  "tassajara-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "bartlett-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "leonards-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "grovers-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Toiyabe National Forest",
+    "pubAccess": "OA"
+  },
+  "mill-creek-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "hot-spring-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "drakesbad": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "wilbur-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Bear Valley Conservation Area",
+    "pubAccess": "XA"
+  },
+  "sulphur-bank": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "klamath-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "elgin-mine": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "castle-rock-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "casa-diablo-hot-pool": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "the-tub": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "little-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "hot-creek-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "west-valley-reservoir-hot-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "calistoga-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "kellog-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "bassett-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "fales-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Toiyabe National Forest",
+    "pubAccess": "OA"
+  },
+  "little-hot-creek-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "big-bend-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "TRIB",
+    "managerType": "TRIB",
+    "unit": "Big Bend Rancheria",
+    "pubAccess": "UK"
+  },
+  "paoha-island-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "hot-spring-fumaroles": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Shasta National Forest",
+    "pubAccess": "OA"
+  },
+  "seyferth-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "boiling-springs-lake": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "hot-spot": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Modoc National Forest",
+    "pubAccess": "OA"
+  },
+  "arrowhead-springs-waterman-hot-spr": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "San Bernardino National Forest",
+    "pubAccess": "OA"
+  },
+  "kelly-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "bumpass-hell": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "hot-creek-gorge-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "casa-diablo-hot-springs-and-geyser": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Inyo National Forest",
+    "pubAccess": "OA"
+  },
+  "sulphur-works-tophet-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "growler-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Lassen Foothills Mill Creek Conservation Easement",
+    "pubAccess": "XA"
+  },
+  "amedee-hot-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "SDOL",
+    "managerType": "STAT",
+    "unit": "California State Lands Commission",
+    "pubAccess": "OA"
+  },
+  "fumarole": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "DOD",
+    "managerType": "FED",
+    "unit": "Naval Air Weapons Station China Lake",
+    "pubAccess": "XA"
+  },
+  "devils-kitchen": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "hot-spring-3": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "terminal-geyser": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "wendel-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "morgan-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Mill Creek Easement",
+    "pubAccess": "XA"
+  },
+  "coso-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "DOD",
+    "managerType": "FED",
+    "unit": "Naval Air Weapons Station China Lake",
+    "pubAccess": "XA"
+  },
+  "lake-city-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "devils-kitchen-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "DOD",
+    "managerType": "FED",
+    "unit": "Naval Air Weapons Station China Lake",
+    "pubAccess": "XA"
+  },
+  "hot-springs-surprise-valley": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "little-geysers": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "SDOL",
+    "managerType": "STAT",
+    "unit": "California State Lands Commission",
+    "pubAccess": "OA"
+  },
+  "the-geysers": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "grizzly-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "hot-spring-4": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "vallejo-white-sulphur-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Blue Rock Springs Park",
+    "pubAccess": "OA"
+  },
+  "muir-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "sulphur-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "tolenas-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "pinches-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "ward-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "bertrand-ranch-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "crohare-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Tri Valley Conservancy Easement",
+    "pubAccess": "OA"
+  },
+  "spring-in-oneill-forebay": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "San Luis Reservoir State Recreation Area",
+    "pubAccess": "OA"
+  },
+  "zim-zim-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "tipton-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Eagle Lake Field Office",
+    "pubAccess": "OA"
+  },
+  "warm-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "corn-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Palm Springs/S. Coast Field Office",
+    "pubAccess": "OA"
+  },
+  "sellicks-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Eagle Lake Field Office",
+    "pubAccess": "OA"
+  },
+  "springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "soda-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Springville Veterans Memorial Park",
+    "pubAccess": "OA"
+  },
+  "one-shot-mining-co": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "boron-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "soda-spring-in-cache-formation": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "iridat-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Little Panoche Valley Conservation Easement",
+    "pubAccess": "XA"
+  },
+  "sulphur-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "sheep-creek-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Barstow Field Office",
+    "pubAccess": "OA"
+  },
+  "lone-tree-mineral-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Rustan",
+    "pubAccess": "XA"
+  },
+  "salt-grass-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mize-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "chance-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "davis-soda-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "cameta-warm-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "warm-spring-2": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "sulphur-spring-2": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Heather Farms",
+    "pubAccess": "OA"
+  },
+  "myers-warm-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Eldorado National Forest",
+    "pubAccess": "OA"
+  },
+  "valley-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "springs-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "soda-station-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Mojave National Preserve",
+    "pubAccess": "OA"
+  },
+  "sulphur-spring-salt-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "bogus-soda-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "carlsbad-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "england-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "baker-soda-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "napa-vichy-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "hildebrande-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "newberry-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "sargent-estate-warm-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "warm-spring-3": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bodie Mountain Wilderness Study Area",
+    "pubAccess": "RA"
+  },
+  "napa-rock-soda-spring-phillips-soda": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "pine-cone-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "JNT",
+    "managerType": "JNT",
+    "unit": "Boggs Mountain Conservation Easements",
+    "pubAccess": "XA"
+  },
+  "pothole-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Modoc National Forest",
+    "pubAccess": "OA"
+  },
+  "el-encino-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "Los Encinos State Historic Park",
+    "pubAccess": "OA"
+  },
+  "fouts-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Mendocino National Forest",
+    "pubAccess": "OA"
+  },
+  "vallecitos-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "El Centro Field Office",
+    "pubAccess": "OA"
+  },
+  "spiers-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "chappo-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Barstow Field Office",
+    "pubAccess": "OA"
+  },
+  "alameda-warm-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "REG",
+    "managerType": "DIST",
+    "unit": "Mission Peak Regional Preserve",
+    "pubAccess": "OA"
+  },
+  "resting-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Barstow Field Office",
+    "pubAccess": "OA"
+  },
+  "warm-sulphur-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ridgecrest Field Office",
+    "pubAccess": "OA"
+  },
+  "jackson-valley-mud-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "little-hunter-canyon-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ridgecrest Field Office",
+    "pubAccess": "OA"
+  },
+  "bad-creek-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "spring-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NGO",
+    "managerType": "NGO",
+    "unit": "Little Panoche Valley Conservation Easement",
+    "pubAccess": "XA"
+  },
+  "pseudo-complexion-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "quigley-soda-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mccoy-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Palm Springs/S. Coast Field Office",
+    "pubAccess": "OA"
+  },
+  "saratoga-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "hot-springs-valley": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Lassen Volcanic National Park",
+    "pubAccess": "OA"
+  },
+  "dos-palmas-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Palm Springs/S. Coast Field Office",
+    "pubAccess": "OA"
+  },
+  "sulphur-springs-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Klamath National Forest",
+    "pubAccess": "OA"
+  },
+  "three-dish-warm-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Bishop Field Office",
+    "pubAccess": "OA"
+  },
+  "mineral-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Alum Rock",
+    "pubAccess": "OA"
+  },
+  "highland-springs-2": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CNTY",
+    "managerType": "LOC",
+    "unit": "Highland Springs Recreation Area",
+    "pubAccess": "OA"
+  },
+  "vichy-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "de-luz-warm-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "tuscan-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mclear-warm-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Plumas National Forest",
+    "pubAccess": "OA"
+  },
+  "abbott-mine": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ukiah Field Office",
+    "pubAccess": "OA"
+  },
+  "springs-3": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "high-rock-spring": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Eagle Lake Field Office",
+    "pubAccess": "OA"
+  },
+  "table-mountain-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mono-basin-warm-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SDOL",
+    "managerType": "STAT",
+    "unit": "California State Lands Commission",
+    "pubAccess": "OA"
+  },
+  "pan-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "mark-west-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "los-guilicos-warm-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "rocky-point-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Golden Gate National Recreation Area",
+    "pubAccess": "OA"
+  },
+  "bare-ranch-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "little-caliente-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "travertine-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "carneros-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "big-soda-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "fish-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "TRIB",
+    "managerType": "TRIB",
+    "unit": "Torres-Martinez Reservation",
+    "pubAccess": "UK"
+  },
+  "shoshone-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Amargosa South Area of Critical Environmental Concern",
+    "pubAccess": "OA"
+  },
+  "essex-springs": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Applegate Field Office",
+    "pubAccess": "OA"
+  },
+  "aetna-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "bainter-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Ridgecrest Field Office",
+    "pubAccess": "OA"
+  },
+  "santa-ysabel-springs-sulphur-spr": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "tylers-bath-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Cucamonga B Roadless Area",
+    "pubAccess": "OA"
+  },
+  "agua-tibia-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "warm-spring-4": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Angeles National Forest",
+    "pubAccess": "OA"
+  },
+  "keane-wonder-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "NPS",
+    "managerType": "FED",
+    "unit": "Death Valley National Park",
+    "pubAccess": "OA"
+  },
+  "springs-at-tecolote-tunnel": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Los Padres National Forest",
+    "pubAccess": "OA"
+  },
+  "riviera-beach-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "dirty-socks-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Owens Lake Area of Critical Environmental Concern",
+    "pubAccess": "OA"
+  },
+  "newman-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Berryessa Snow Mountain National Monument",
+    "pubAccess": "OA"
+  },
+  "whitmore-hot-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "CITY",
+    "managerType": "LOC",
+    "unit": "Los Angeles Department of Water and Power",
+    "pubAccess": "OA"
+  },
+  "pecho-warm-springs": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "SPR",
+    "managerType": "STAT",
+    "unit": "Montaña de Oro State Park",
+    "pubAccess": "OA"
+  },
+  "spring-3": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "fairview-hot-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "byron-hot-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "canyon-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "BLM",
+    "managerType": "FED",
+    "unit": "Palm Springs/S. Coast Field Office",
+    "pubAccess": "OA"
+  },
+  "gordon-warm-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "st-helena-white-sulphur-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "paraiso-springs-sulphur-spring": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "dolans-hot-spring": {
+    "found": true,
+    "viaRadius": false,
+    "managerName": "OTHS",
+    "managerType": "STAT",
+    "unit": "Landels-Hill Big Creek Reserve",
+    "pubAccess": "RA"
+  },
+  "newsom-springs": {
+    "found": false,
+    "viaRadius": false,
+    "managerName": null,
+    "managerType": null,
+    "unit": null,
+    "pubAccess": null
+  },
+  "spring-4": {
+    "found": true,
+    "viaRadius": true,
+    "managerName": "USFS",
+    "managerType": "FED",
+    "unit": "Plumas National Forest",
+    "pubAccess": "OA"
+  }
+}
