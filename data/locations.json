@@ -17,7 +17,9 @@
         "hikein"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/2019_Deep_Creek_Hot_Springs_5_small_pools_and_Deep_Creek.jpg/500px-2019_Deep_Creek_Hot_Springs_5_small_pools_and_Deep_Creek.jpg",
-      "imageAttribution": "Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "The springs sit downstream of the stretch of Deep Creek the Forest Service has closed through June 2027, so the desert-side trails still reach them (the Bowen Ranch shortcut is private and charges day-use) — check San Bernardino NF alerts before hiking in."
     },
     {
       "id": "travertine",
@@ -36,7 +38,9 @@
         "mono-county"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Travertine_Hot_Springs_%285113679437%29.jpg/500px-Travertine_Hot_Springs_%285113679437%29.jpg",
-      "imageAttribution": "Don DeBold from San Jose, CA, USA, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Don DeBold from San Jose, CA, USA, CC BY 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "Free BLM soaking pools at the end of a short dirt road outside Bridgeport, open year-round apart from occasional week-long closures for tribal ceremonial use — worth a glance at BLM Bishop announcements before a long drive."
     },
     {
       "id": "buckeye",
@@ -53,7 +57,9 @@
         "waterfall",
         "creek",
         "mono-county"
-      ]
+      ],
+      "access": "public",
+      "accessNote": "Free, undeveloped creekside pools on Humboldt-Toiyabe National Forest land near Bridgeport, reached by a few miles of dirt road and a steep short path down — open whenever the road is passable, which winter often decides."
     },
     {
       "id": "wild-willys",
@@ -73,7 +79,9 @@
         "accessible"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Wild_Willy%27s_Hot_Spring_Parking_%2852261305545%29.jpg/500px-Wild_Willy%27s_Hot_Spring_Parking_%2852261305545%29.jpg",
-      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons"
+      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "Free BLM springs on the Long Valley plateau east of Mammoth, a quarter-mile boardwalk stroll from the dirt-road parking area, with road conditions the only usual obstacle."
     },
     {
       "id": "saline-valley",
@@ -94,7 +102,9 @@
         "multi-day"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Truck_in_Saline_Valley%2C_1999.jpg/500px-Truck_in_Saline_Valley%2C_1999.jpg",
-      "imageAttribution": "D'oh Boy (Mark Holloway) from Beatty, Nevada, USA, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "D'oh Boy (Mark Holloway) from Beatty, Nevada, USA, CC BY 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "The tubs and primitive campground are open in Death Valley's backcountry — a park entrance pass applies, and the long washboard Saline Valley Road demands a rugged high-clearance vehicle and a check of NPS road conditions first."
     },
     {
       "id": "hot-creek",
@@ -114,7 +124,9 @@
         "viewpoint-only"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Hot_Creek_Geological_Site_in_Mammoth_Lakes.jpg/500px-Hot_Creek_Geological_Site_in_Mammoth_Lakes.jpg",
-      "imageAttribution": "Srishti Sethi, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "Srishti Sethi, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "closed",
+      "accessNote": "The geologic site welcomes day-use visitors on the overlook paths, but entering the scalding, unpredictable water is prohibited by forest order — this one is for looking, not soaking."
     },
     {
       "id": "keoughs",
@@ -132,7 +144,9 @@
         "owens-valley",
         "bishop",
         "inyo-county"
-      ]
+      ],
+      "access": "public",
+      "accessNote": "Free rock-dammed soaking pools on public land in the warm ditch just downstream of the separate Keough's Hot Springs resort, which charges for its developed pool next door."
     },
     {
       "id": "gaviota",
@@ -151,7 +165,9 @@
         "socal"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/2018.12.23_Gaviota_Hot_Springs_%2804%29_%2832704494988%29.jpg/500px-2018.12.23_Gaviota_Hot_Springs_%2804%29_%2832704494988%29.jpg",
-      "imageAttribution": "Vahe Martirosyan from Glendale, CA, USA, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "Vahe Martirosyan from Glendale, CA, USA, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "A gentle one-mile hike from the Gaviota State Park trailhead reaches the warm pools; the park charges a day-use parking fee and the gate closes at sunset."
     },
     {
       "id": "sespe",
@@ -172,7 +188,9 @@
         "socal"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sespe_Wilderness_%2814528495104%29.jpg/500px-Sespe_Wilderness_%2814528495104%29.jpg",
-      "imageAttribution": "Chris M Morris, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Chris M Morris, CC BY 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "Free and open inside the Sespe Wilderness but seriously remote — a 16-20 mile round-trip backpack, and the adjacent Sespe Condor Sanctuary remains closed to all entry."
     },
     {
       "id": "remington",
@@ -191,7 +209,9 @@
         "central-california"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Getting_ready_to_dip_into_hot_natural_springs_%2826648297580%29.jpg/500px-Getting_ready_to_dip_into_hot_natural_springs_%2826648297580%29.jpg",
-      "imageAttribution": "daveynin from United States, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "daveynin from United States, CC BY 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "The volunteer-tended riverside tubs remain open via a short steep trail off Kern Canyon Road — don't confuse them with nearby Miracle Hot Springs, which is closed."
     },
     {
       "id": "miracle",
@@ -210,7 +230,9 @@
         "central-california"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/-CALIFORNIA-Q-0001-_Hobo_Hot_Springs_-_Kern_River_%2850402595378%29.jpg/500px--CALIFORNIA-Q-0001-_Hobo_Hot_Springs_-_Kern_River_%2850402595378%29.jpg",
-      "imageAttribution": "WaterArchives.org from Las Cruces, New Mexico, United States, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "WaterArchives.org from Las Cruces, New Mexico, United States, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "closed",
+      "accessNote": "Closed by Forest Service order through February 2028 after repeated drownings — the tubs were demolished and both entry and roadside parking are prohibited."
     },
     {
       "id": "mono",
@@ -229,7 +251,9 @@
         "elevation"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mono_Hot_Springs.jpg/500px-Mono_Hot_Springs.jpg",
-      "imageAttribution": "Vlad Butsky, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Vlad Butsky, CC BY 2.0, via Wikimedia Commons",
+      "access": "public",
+      "accessNote": "Free natural tubs dot the riverbank on national forest land across from the seasonal resort (which offers a paid bathhouse); Kaiser Pass Road is only open roughly late May through late October."
     },
     {
       "id": "grover",
@@ -248,7 +272,9 @@
         "family-friendly"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Grover_Hot_Springs_State_Park%2C_California_3.jpg/500px-Grover_Hot_Springs_State_Park%2C_California_3.jpg",
-      "imageAttribution": "Maddapple, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "Maddapple, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "fee",
+      "accessNote": "The park's hot-springs pool complex is open again, currently Friday through Monday, with pool admission tickets sold at the park first-come, first-served."
     },
     {
       "id": "vichy",
@@ -266,7 +292,9 @@
         "carbonated",
         "north-coast",
         "landmark"
-      ]
+      ],
+      "access": "fee",
+      "accessNote": "This historic private resort opens its champagne mineral baths, pools, and 700 acres of trails to the public with day passes, though holiday periods limit day-use hours."
     },
     {
       "id": "calistoga-geyser",
@@ -285,7 +313,9 @@
         "north-bay"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Old_Faithful_Geyser%2C_Calistoga%2C_California.jpg/500px-Old_Faithful_Geyser%2C_Calistoga%2C_California.jpg",
-      "imageAttribution": "Eugene Zelenko, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "Eugene Zelenko, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "fee",
+      "accessNote": "A commercial roadside attraction open year-round with paid admission to watch the geyser erupt — this one is for viewing, not soaking."
     },
     {
       "id": "benton",
@@ -305,7 +335,9 @@
         "remote"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Benton_Hot_Springs.JPG/500px-Benton_Hot_Springs.JPG",
-      "imageAttribution": "Buck2825, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Buck2825, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "private",
+      "accessNote": "The historic inn and campground pipe the springs to private tubs reserved for overnight guests — rooms, houses, and tub-side campsites — with no drop-in day soaking."
     },
     {
       "id": "tecopa",
@@ -325,7 +357,9 @@
         "death-valley"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Tecopa_California_5.jpg/500px-Tecopa_California_5.jpg",
-      "imageAttribution": "Stan Shebs, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Stan Shebs, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "fee",
+      "accessNote": "Inyo County's bathhouse and campground, now run by a concessionaire, charge day-use and camping fees — county code makes the gender-separated baths clothing-free — and several private resorts in town offer their own pools."
     },
     {
       "id": "esalen",
@@ -346,7 +380,9 @@
         "clothing-optional"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Slates_Hot_Springs_-_fileDSC_5788-w.jpg/500px-Slates_Hot_Springs_-_fileDSC_5788-w.jpg",
-      "imageAttribution": "John Wiley User:Jw4nvc - Santa Barbara, California, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "John Wiley User:Jw4nvc - Santa Barbara, California, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "private",
+      "accessNote": "The cliffside baths are reserved for Esalen workshop and overnight guests, and reservations for the famous 1–3 AM public night bathing are currently closed."
     },
     {
       "id": "wister-mud-pot",
@@ -362,7 +398,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Salton Sea - Irrigation District) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-hot-spring",
@@ -378,7 +416,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Guests_at_Black_Sulphur_Springs%2C_Gilman%27s_Relief_Hot_Springs.png/500px-Guests_at_Black_Sulphur_Springs%2C_Gilman%27s_Relief_Hot_Springs.png",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Eolian Dunes Preserve) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "paradise-spring",
@@ -396,7 +436,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Wabash_Indiana_Paradise_Springs_Council_Cabin.JPG/500px-Wabash_Indiana_Paradise_Springs_Council_Cabin.JPG",
-      "imageAttribution": "Chris Light (talk), CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Chris Light (talk), CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Superior-Cronese Area of Critical Environmental Concern) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "yates-hot-springs",
@@ -413,7 +455,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bali_%28Enchanted_isle%29%2C_by_Helen_Eva_Yates%2C_1922.djvu/page1-500px-Bali_%28Enchanted_isle%29%2C_by_Helen_Eva_Yates%2C_1922.djvu.jpg",
-      "imageAttribution": "Helen Eva Yates, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Helen Eva Yates, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "grapevine-springs",
@@ -429,7 +473,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/California%2C_Spring%2C_Tejon_Pass%2C_Grapevine_Hill%2C_2012_-_panoramio.jpg/500px-California%2C_Spring%2C_Tejon_Pass%2C_Grapevine_Hill%2C_2012_-_panoramio.jpg",
-      "imageAttribution": "Chris English, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Chris English, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "soda-springs",
@@ -446,7 +492,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/San_Francisco_Zephyr_with_SP_helper_at_Soda_Springs%2C_December_1980.jpg/500px-San_Francisco_Zephyr_with_SP_helper_at_Soda_Springs%2C_December_1980.jpg",
-      "imageAttribution": "Drew  Jacksich from San Jose, California Republic, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Drew  Jacksich from San Jose, California Republic, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (South Sierra Roadless Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "lakeview-hot-springs",
@@ -462,7 +510,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/California_a_guide_to_the_Golden_state-WPA-1939.djvu/page1-500px-California_a_guide_to_the_Golden_state-WPA-1939.djvu.jpg",
-      "imageAttribution": "Federal Writers' Project of the w:Works Progress Administration of Northern C..., Public domain, via Wikimedia Commons"
+      "imageAttribution": "Federal Writers' Project of the w:Works Progress Administration of Northern C..., Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mud-pots",
@@ -480,7 +530,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mud_Pots_and_John_L._Featherstone_Geothermal_Plant.jpg/500px-Mud_Pots_and_John_L._Featherstone_Geothermal_Plant.jpg",
-      "imageAttribution": "Blervis, CC0, via Wikimedia Commons"
+      "imageAttribution": "Blervis, CC0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Imperial Wildlife Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "mud-pots-2",
@@ -498,7 +550,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mud_Pots_and_John_L._Featherstone_Geothermal_Plant.jpg/500px-Mud_Pots_and_John_L._Featherstone_Geothermal_Plant.jpg",
-      "imageAttribution": "Blervis, CC0, via Wikimedia Commons"
+      "imageAttribution": "Blervis, CC0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Salton Sea - Irrigation District) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hoods-hot-springs",
@@ -513,7 +567,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Cooley Ranch land closed to public access; 1915 survey site."
     },
     {
       "id": "agua-caliente-springs",
@@ -530,7 +586,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Agua_Caliente_County_Park.JPG/500px-Agua_Caliente_County_Park.JPG",
-      "imageAttribution": "Jim1138, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Jim1138, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Anza-Borrego Desert State Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "jacumba-hot-springs",
@@ -547,7 +605,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Jacumba_California.jpg/500px-Jacumba_California.jpg",
-      "imageAttribution": "Perdelsky (talk) / Perdelsky at en.wikipedia, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Perdelsky (talk) / Perdelsky at en.wikipedia, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "stinking-springs",
@@ -564,7 +624,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Stinking_Springs.jpg/500px-Stinking_Springs.jpg",
-      "imageAttribution": "Robert G. McCubbin collection, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Robert G. McCubbin collection, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "soboda-hot-springs",
@@ -578,7 +640,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On tribal land — access requires permission; 1915 survey site."
     },
     {
       "id": "paso-robles-artesian-spring",
@@ -593,7 +657,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "nevares-springs",
@@ -609,7 +675,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "wheeler-springs",
@@ -625,7 +693,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Wheeler-springs-smallest-post-office-in-america.png/500px-Wheeler-springs-smallest-post-office-in-america.png",
-      "imageAttribution": "TOLocal, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "TOLocal, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "palm-springs-agua-caliente-spring",
@@ -641,7 +711,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Agua_Caliente_Band_signage_downtown_Palm_Springs.jpg/500px-Agua_Caliente_Band_signage_downtown_Palm_Springs.jpg",
-      "imageAttribution": "Visviva, CC0, via Wikimedia Commons"
+      "imageAttribution": "Visviva, CC0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On tribal land — access requires permission; 1915 survey site."
     },
     {
       "id": "orrs-springs",
@@ -658,7 +730,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/VIews_along_Comptche_Ukiah_Road_-_April_2023_-_Sarah_Stierch_02.jpg/500px-VIews_along_Comptche_Ukiah_Road_-_April_2023_-_Sarah_Stierch_02.jpg",
-      "imageAttribution": "Missvain, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Missvain, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "squaw-baths",
@@ -673,7 +747,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Farm Service Agency Interest Of Ca land closed to public access; 1915 survey site."
     },
     {
       "id": "crabtree-hot-springs",
@@ -690,7 +766,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CrabTreeHotSprings.JPG/500px-CrabTreeHotSprings.JPG",
-      "imageAttribution": "CrabTree13, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "CrabTree13, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "gilroy-hot-springs",
@@ -707,7 +785,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gilroy_hot_springs_pool.jpg/500px-Gilroy_hot_springs_pool.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Henry W. Coe State Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "indian-valley-hot-springs",
@@ -722,7 +802,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "willett-hot-springs",
@@ -738,7 +820,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Willett_Hot_Spring_Sespe_Wilderness.jpg/500px-Willett_Hot_Spring_Sespe_Wilderness.jpg",
-      "imageAttribution": "Nudeturtle at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Nudeturtle at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "horseshoe-spring",
@@ -755,7 +839,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Sunrise_reflection_at_Horseshoe_Spring_%2853912881481%29.jpg/500px-Sunrise_reflection_at_Horseshoe_Spring_%2853912881481%29.jpg",
-      "imageAttribution": "YellowstoneNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "YellowstoneNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "anderson-springs",
@@ -772,7 +858,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Brandon_Anderson_%2853906719635%29.jpg/500px-Brandon_Anderson_%2853906719635%29.jpg",
-      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons"
+      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "kern-hot-spring",
@@ -789,7 +877,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sheep_drive_in_front_of_the_Hot_Springs_House_c.1900.png/500px-Sheep_drive_in_front_of_the_Hot_Springs_House_c.1900.png",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Sequoia National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "matilija-hot-springs",
@@ -805,7 +895,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Creek_Scene%2C_Matilija_Hot_Springs%2C_1911.jpg/500px-Creek_Scene%2C_Matilija_Hot_Springs%2C_1911.jpg",
-      "imageAttribution": "J.R. Brakey, Public domain, via Wikimedia Commons"
+      "imageAttribution": "J.R. Brakey, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "eden-hot-springs",
@@ -821,7 +913,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Eden_Hot_Springs_circa_1898.jpg/500px-Eden_Hot_Springs_circa_1898.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "blaney-meadows-hot-springs",
@@ -836,7 +930,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Sierra National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "lower-warm-springs-saline-valley",
@@ -852,7 +948,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "fish-creek-hot-springs-iva-bell",
@@ -867,7 +965,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Sierra National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "san-marcos-hot-spring",
@@ -881,7 +981,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "point-arena-hot-springs",
@@ -898,7 +1000,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Pt_Arena_Hot_Springs_2010-2043.tif/lossy-page1-500px-Pt_Arena_Hot_Springs_2010-2043.tif.jpg",
-      "imageAttribution": "Unknown, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Garcia River Forest land closed to public access; 1915 survey site."
     },
     {
       "id": "campbell-hot-springs",
@@ -912,7 +1016,9 @@
       "tags": [
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Tahoe National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "highland-springs",
@@ -928,7 +1034,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Wrangler%2C_Highland_Springs_Ranch_7-2011_%286750023941%29.jpg/500px-Wrangler%2C_Highland_Springs_Ranch_7-2011_%286750023941%29.jpg",
-      "imageAttribution": "inkknife_2000 (7.5 million views +), CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "inkknife_2000 (7.5 million views +), CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "delonegha-hot-springs",
@@ -945,7 +1053,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Delonegha_Springs%2C_Kern_County_circa_1915.jpg/500px-Delonegha_Springs%2C_Kern_County_circa_1915.jpg",
-      "imageAttribution": "Gerald A. Waring, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Gerald A. Waring, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Sequoia National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "blank-spring-manzanita-mine-sprs",
@@ -960,7 +1070,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "coalinga-mineral-springs",
@@ -976,7 +1088,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Coalinga_Mineral_Springs_%2851191787256%29.jpg/500px-Coalinga_Mineral_Springs_%2851191787256%29.jpg",
-      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons"
+      "imageAttribution": "blmcalifornia, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Coalinga Mineral Springs Public Access) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "fort-bidwell-hot-spring",
@@ -991,7 +1105,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On tribal land — access requires permission; 1915 survey site."
     },
     {
       "id": "howard-springs",
@@ -1008,7 +1124,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Howard_Springs%2C_Lake_County%2C_California_c._1910.png",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "the-hot-springs",
@@ -1025,7 +1143,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Desert_Hot_Springs%2C_California_%288364279254%29.jpg/500px-Desert_Hot_Springs%2C_California_%288364279254%29.jpg",
-      "imageAttribution": "1950sUnlimited, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "1950sUnlimited, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spring",
@@ -1042,7 +1162,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg/500px-Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg",
-      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Bakersfield Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "democrat-hot-springs",
@@ -1059,7 +1181,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/P16003coll2_12991_full_-_Huntington_SoCal_Ed_-_Call_No_02-01243_-_Kern_River_No._1_-_View_of_Democrat_Hot_Springs_circa_1923_by_G._Haven_Bishop.jpg/500px-P16003coll2_12991_full_-_Huntington_SoCal_Ed_-_Call_No_02-01243_-_Kern_River_No._1_-_View_of_Democrat_Hot_Springs_circa_1923_by_G._Haven_Bishop.jpg",
-      "imageAttribution": "G. Haven Bishop, Public domain, via Wikimedia Commons"
+      "imageAttribution": "G. Haven Bishop, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Sequoia National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "whites-point-hot-springs",
@@ -1073,7 +1197,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Marilyn Ryan Sunset Point Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "reds-meadow-hot-springs",
@@ -1088,7 +1214,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "temecula-hot-springs",
@@ -1104,7 +1232,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Soboba_Hot_Springs%2C_Relief_Hot_Springs%2C_Soboba_Reservation%2C_San_Jacinto%2C_California_1917.jpg/500px-Soboba_Hot_Springs%2C_Relief_Hot_Springs%2C_Soboba_Reservation%2C_San_Jacinto%2C_California_1917.jpg",
-      "imageAttribution": "Gerald A. Waring/USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Gerald A. Waring/USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Creekside Village Green Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "gilman-hot-springs",
@@ -1120,7 +1250,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Gilman%27s_Hot_Springs%2C_San_Jacinto%2C_Calif_%2866132%29.jpg/500px-Gilman%27s_Hot_Springs%2C_San_Jacinto%2C_Calif_%2866132%29.jpg",
-      "imageAttribution": "Tichnor Brothers, Publisher, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Tichnor Brothers, Publisher, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Potrero Area of Critical Environmental Concern) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "montecito-hot-springs",
@@ -1136,7 +1268,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Montecito_Hot_Springs%2C_circa_1880.jpg/500px-Montecito_Hot_Springs%2C_circa_1880.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "miracle-hot-sprs-hobo-hot-sprs",
@@ -1151,7 +1285,9 @@
         "kern-county",
         "central-california",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Sequoia National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "mercey-hot-springs",
@@ -1167,7 +1303,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercey_Hot_Springs_2006.jpg/500px-Mercey_Hot_Springs_2006.jpg",
-      "imageAttribution": "David Jordan at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "David Jordan at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-creek",
@@ -1184,7 +1322,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Sulphur_Creek_1975.jpg/500px-Sulphur_Creek_1975.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Attribution, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Attribution, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "palm-spring-saline-valley",
@@ -1202,7 +1342,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Saline_Valley_Palm_Spring.jpg/500px-Saline_Valley_Palm_Spring.jpg",
-      "imageAttribution": "Gedstrom, CC BY 3.0, via Wikimedia Commons"
+      "imageAttribution": "Gedstrom, CC BY 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "wild-willies",
@@ -1217,7 +1359,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "san-juan-hot-springs",
@@ -1233,7 +1377,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/San_Juan_Creek_Canyon%2C_Orange_County%2C_California_-_2023_November_01.jpg/500px-San_Juan_Creek_Canyon%2C_Orange_County%2C_California_-_2023_November_01.jpg",
-      "imageAttribution": "Jengod, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Jengod, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Ronald W. Caspers Wilderness Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "harbin-springs",
@@ -1250,7 +1396,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Harbin_Hot_Springs.png",
-      "imageAttribution": "U.S. Government Printing Office, Public domain, via Wikimedia Commons"
+      "imageAttribution": "U.S. Government Printing Office, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "slates-hot-springs",
@@ -1266,7 +1414,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Slates_Hot_Springs_-_fileDSC_5788-w.jpg/500px-Slates_Hot_Springs_-_fileDSC_5788-w.jpg",
-      "imageAttribution": "John Wiley User:Jw4nvc - Santa Barbara, California, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "John Wiley User:Jw4nvc - Santa Barbara, California, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Monterey Bay National Marine Sanctuary) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "california-hot-springs",
@@ -1283,7 +1433,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Matilija_Hot_Springs%2C_California_1905.jpg/500px-Matilija_Hot_Springs%2C_California_1905.jpg",
-      "imageAttribution": "Michael Rieder, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Michael Rieder, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Giant Sequoia National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "stingleys-hot-springs",
@@ -1297,7 +1449,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "keough-hot-springs",
@@ -1314,7 +1468,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/LADWP_Photo_Collection_view_from_Keough_Hot_Springs_resort_looking_southwest_in_Owens_Valley.jpg/500px-LADWP_Photo_Collection_view_from_Keough_Hot_Springs_resort_looking_southwest_in_Owens_Valley.jpg",
-      "imageAttribution": "LADWP, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LADWP, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "jordan-hot-springs",
@@ -1331,7 +1487,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Pool_at_Jordan_Hot_Springs_%2844535240672%29.jpg/500px-Pool_at_Jordan_Hot_Springs_%2844535240672%29.jpg",
-      "imageAttribution": "David Bakken, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "David Bakken, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "vickers-hot-springs",
@@ -1345,7 +1503,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "wrenden-hot-sprs-elsinore-hot-sprs",
@@ -1359,7 +1519,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "seigler-springs",
@@ -1376,7 +1538,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Appendix_to_the_Journals_of_the_Senate_and_Assembly_of_the_session_of_the_Legislature_of_the_State_of_California_%281917%29_%2814783785442%29.jpg/500px-Appendix_to_the_Journals_of_the_Senate_and_Assembly_of_the_session_of_the_Legislature_of_the_State_of_California_%281917%29_%2814783785442%29.jpg",
-      "imageAttribution": "Internet Archive Book Images, No restrictions, via Wikimedia Commons"
+      "imageAttribution": "Internet Archive Book Images, No restrictions, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-springs",
@@ -1393,7 +1557,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Desert_Hot_Springs%2C_California_%288364279254%29.jpg/500px-Desert_Hot_Springs%2C_California_%288364279254%29.jpg",
-      "imageAttribution": "1950sUnlimited, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "1950sUnlimited, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "glen-ivy-hot-springs",
@@ -1407,7 +1573,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "brockway-hot-springs",
@@ -1421,7 +1589,9 @@
       "tags": [
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Tahoe National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "murrietta-hot-springs",
@@ -1435,7 +1605,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "scovern-hot-springs",
@@ -1452,7 +1624,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Scovern_Hot_Springs_Hotel_in_1911.jpg/500px-Scovern_Hot_Springs_Hotel_in_1911.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "Within a privately managed area (Hot Springs Valley Wetlands) — 1915 survey site, current condition unverified."
     },
     {
       "id": "big-caliente",
@@ -1468,7 +1642,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Little_caliente_%282734000882%29.jpg/500px-Little_caliente_%282734000882%29.jpg",
-      "imageAttribution": "snapper from Ventura County, CA, USA, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "snapper from Ventura County, CA, USA, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Diable Roadless Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "dehy-hot-spring",
@@ -1483,7 +1659,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "skaggs-springs",
@@ -1500,7 +1678,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/CA_Skaggs_Springs_466404_1978_24000_geo_%28TIF%29.tif/lossy-page1-500px-CA_Skaggs_Springs_466404_1978_24000_geo_%28TIF%29.tif.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lake Sonoma) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-springs-menlo-baths",
@@ -1515,7 +1695,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hunt-hot-spring",
@@ -1530,7 +1712,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "warner-hot-spring",
@@ -1546,7 +1730,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Warner%27s_hot_springs%2C_%22Agua_Caliente%22%2C_ca.1900_%28CHS-744%29.jpg/500px-Warner%27s_hot_springs%2C_%22Agua_Caliente%22%2C_ca.1900_%28CHS-744%29.jpg",
-      "imageAttribution": "Thresher, George P., Public domain, via Wikimedia Commons"
+      "imageAttribution": "Thresher, George P., Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "jones-fountain-of-life-spring",
@@ -1561,7 +1747,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Sulphur Creek land closed to public access; 1915 survey site."
     },
     {
       "id": "tassajara-hot-springs",
@@ -1577,7 +1765,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Tassajara_Hotel_and_cars_1920.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "bartlett-springs",
@@ -1594,7 +1784,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Barlett_Spring_at_Bartlett_Springs%2C_Lake_County%2C_California.png",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "leonards-hot-springs",
@@ -1611,7 +1803,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/CA_Leonards_Hot_Springs_292269_1990_24000_geo_%28TIF%29.tif/lossy-page1-500px-CA_Leonards_Hot_Springs_292269_1990_24000_geo_%28TIF%29.tif.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "grovers-hot-springs",
@@ -1628,7 +1822,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Grover_Hot_Springs_State_Park%2C_California_3.jpg/500px-Grover_Hot_Springs_State_Park%2C_California_3.jpg",
-      "imageAttribution": "Maddapple, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "Maddapple, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Toiyabe National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "mill-creek-springs",
@@ -1645,7 +1841,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mill_Creek_downstream_at_Warm_Springs_Truck_Rd_-_panoramio.jpg/500px-Mill_Creek_downstream_at_Warm_Springs_Truck_Rd_-_panoramio.jpg",
-      "imageAttribution": "Icy FaFez, CC BY 3.0, via Wikimedia Commons"
+      "imageAttribution": "Icy FaFez, CC BY 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spring-2",
@@ -1662,7 +1860,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg/500px-Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg",
-      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "drakesbad",
@@ -1679,7 +1879,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Drakesbad_Lodge_%288639932467%29.jpg/500px-Drakesbad_Lodge_%288639932467%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "wilbur-springs",
@@ -1696,7 +1898,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Wilbur_Springs_CA_3604.jpg/500px-Wilbur_Springs_CA_3604.jpg",
-      "imageAttribution": "Stepheng3, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Stepheng3, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Bear Valley Conservation Area land closed to public access; 1915 survey site."
     },
     {
       "id": "sulphur-bank",
@@ -1713,7 +1917,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Sulphur_Bank_Mercury_Mine.jpg/500px-Sulphur_Bank_Mercury_Mine.jpg",
-      "imageAttribution": "Marcia Wright, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "Marcia Wright, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "klamath-hot-spring",
@@ -1728,7 +1934,9 @@
         "siskiyou",
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "elgin-mine",
@@ -1745,7 +1953,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Appendix_to_the_Journals_of_the_Senate_and_Assembly_of_the_session_of_the_Legislature_of_the_State_of_California_%281917%29_%2814597458379%29.jpg/500px-Appendix_to_the_Journals_of_the_Senate_and_Assembly_of_the_session_of_the_Legislature_of_the_State_of_California_%281917%29_%2814597458379%29.jpg",
-      "imageAttribution": "Internet Archive Book Images, No restrictions, via Wikimedia Commons"
+      "imageAttribution": "Internet Archive Book Images, No restrictions, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "castle-rock-springs",
@@ -1762,7 +1972,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Montroydite-401025_%28Marko_Burkhardt%29.jpg/500px-Montroydite-401025_%28Marko_Burkhardt%29.jpg",
-      "imageAttribution": "Marko Burkhardt, CC BY-SA 3.0 de, via Wikimedia Commons"
+      "imageAttribution": "Marko Burkhardt, CC BY-SA 3.0 de, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "casa-diablo-hot-pool",
@@ -1777,7 +1989,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "the-tub",
@@ -1794,7 +2008,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Edgar_Germain_Hilaire_Degas_031.jpg/500px-Edgar_Germain_Hilaire_Degas_031.jpg",
-      "imageAttribution": "Edgar Degas, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Edgar Degas, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "little-hot-spring",
@@ -1811,7 +2027,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Little_Hot_Springs_Valley_%2813172774664%29.jpg/500px-Little_Hot_Springs_Valley_%2813172774664%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-creek-springs",
@@ -1828,7 +2046,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/2022-03-24_19_38_19_UTC_minus_7_View_from_an_airplane_looking_north_across_north-central_Nye_County%2C_Nevada%2C_with_the_Hot_Creek_Range_in_the_lower_center_flanked_by_Hot_Creek_Valley%2C_the_Park_Range_and_Little_Fish_Lake_Valley.jpg/500px-thumbnail.jpg",
-      "imageAttribution": "Wikimedia Commons"
+      "imageAttribution": "Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "west-valley-reservoir-hot-spring",
@@ -1843,7 +2063,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "calistoga-hot-springs",
@@ -1860,7 +2082,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Calistoga_Spa_Hot_Springs_Pool_View.jpg/500px-Calistoga_Spa_Hot_Springs_Pool_View.jpg",
-      "imageAttribution": "CalistogaSpa, CC BY-SA 3.0, via Wikimedia Commons"
+      "imageAttribution": "CalistogaSpa, CC BY-SA 3.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "kellog-hot-springs",
@@ -1875,7 +2099,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "bassett-hot-springs",
@@ -1890,7 +2116,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "fales-hot-springs",
@@ -1907,7 +2135,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Falies_Hot_Springs_California_by_D_Ramey_Logan.jpg/500px-Falies_Hot_Springs_California_by_D_Ramey_Logan.jpg",
-      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Toiyabe National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "little-hot-creek-spring",
@@ -1924,7 +2154,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Little-hot-creek.jpg/500px-Little-hot-creek.jpg",
-      "imageAttribution": "Eeekster, CC BY 3.0, via Wikimedia Commons"
+      "imageAttribution": "Eeekster, CC BY 3.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "big-bend-hot-springs",
@@ -1941,7 +2173,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/So_Big_%281924%29.djvu/page1-500px-So_Big_%281924%29.djvu.jpg",
-      "imageAttribution": "Edna Ferber, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Edna Ferber, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On tribal land — access requires permission; 1915 survey site."
     },
     {
       "id": "paoha-island-springs",
@@ -1956,7 +2190,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spring-fumaroles",
@@ -1973,7 +2209,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mudcracks_in_dried_hot_spring_%28Bumpass_Hell%2C_Lassen_Volcano_National_Park%2C_California%2C_USA%29.jpg/500px-Mudcracks_in_dried_hot_spring_%28Bumpass_Hell%2C_Lassen_Volcano_National_Park%2C_California%2C_USA%29.jpg",
-      "imageAttribution": "James St. John, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "James St. John, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Shasta National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "seyferth-hot-springs",
@@ -1988,7 +2226,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "boiling-springs-lake",
@@ -2005,7 +2245,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Boiling_Springs_Lake_%288553657740%29.jpg/500px-Boiling_Springs_Lake_%288553657740%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spot",
@@ -2022,7 +2264,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/August_Complex_wildfire_with_some_hot_spots_producing_lots_of_smoke%2C_California%2C_USA_-_October_4th%2C_2020_%2850422211598%29.jpg/500px-August_Complex_wildfire_with_some_hot_spots_producing_lots_of_smoke%2C_California%2C_USA_-_October_4th%2C_2020_%2850422211598%29.jpg",
-      "imageAttribution": "Pierre Markuse, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Pierre Markuse, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Modoc National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "arrowhead-springs-waterman-hot-spr",
@@ -2037,7 +2281,9 @@
         "san-bernardino",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (San Bernardino National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "kelly-hot-spring",
@@ -2052,7 +2298,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "bumpass-hell",
@@ -2069,7 +2317,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Aquamarine_water_pool_at_Bumpass_Hell-8882.jpg/500px-Aquamarine_water_pool_at_Bumpass_Hell-8882.jpg",
-      "imageAttribution": "Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-creek-gorge-springs",
@@ -2086,7 +2336,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hot_springs_%28Hot_Creek_Gorge%2C_Long_Valley_Caldera%2C_California%2C_USA%29_19.jpg/500px-Hot_springs_%28Hot_Creek_Gorge%2C_Long_Valley_Caldera%2C_California%2C_USA%29_19.jpg",
-      "imageAttribution": "James St. John, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "James St. John, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "casa-diablo-hot-springs-and-geyser",
@@ -2101,7 +2353,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Inyo National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-works-tophet-hot-springs",
@@ -2116,7 +2370,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "growler-hot-spring",
@@ -2131,7 +2387,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Lassen Foothills Mill Creek Conservation Easement land closed to public access; 1915 survey site."
     },
     {
       "id": "amedee-hot-springs",
@@ -2146,7 +2404,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (California State Lands Commission) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "fumarole",
@@ -2164,7 +2424,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fumarole_%288552557319%29.jpg/500px-Fumarole_%288552557319%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Naval Air Weapons Station China Lake land closed to public access; 1915 survey site."
     },
     {
       "id": "devils-kitchen",
@@ -2181,7 +2443,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Devils_Kitchen_%288552556947%29.jpg/500px-Devils_Kitchen_%288552556947%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spring-3",
@@ -2198,7 +2462,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg/500px-Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg",
-      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "terminal-geyser",
@@ -2215,7 +2481,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Terminal_Geyser_%288552553423%29.jpg/500px-Terminal_Geyser_%288552553423%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "wendel-hot-springs",
@@ -2232,7 +2500,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/CA_Wendel_Hot_Springs_102415_1988_24000_geo_%28TIF%29.tif/lossy-page1-500px-CA_Wendel_Hot_Springs_102415_1988_24000_geo_%28TIF%29.tif.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "morgan-hot-spring",
@@ -2249,7 +2519,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mrs._Burnam%27s_Marriage_Told_in_the_The_Desert_Sun_of_Palm_Springs%2C_California_on_November_23%2C_1960.jpg/500px-Mrs._Burnam%27s_Marriage_Told_in_the_The_Desert_Sun_of_Palm_Springs%2C_California_on_November_23%2C_1960.jpg",
-      "imageAttribution": "Ellen Saunders, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Ellen Saunders, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Mill Creek Easement land closed to public access; 1915 survey site."
     },
     {
       "id": "coso-hot-springs",
@@ -2267,7 +2539,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Coso-hot-springs.jpg/500px-Coso-hot-springs.jpg",
-      "imageAttribution": "Thompson, D.G., Public domain, via Wikimedia Commons"
+      "imageAttribution": "Thompson, D.G., Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Naval Air Weapons Station China Lake land closed to public access; 1915 survey site."
     },
     {
       "id": "lake-city-hot-springs",
@@ -2284,7 +2558,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Urbita_Hot_Springs_circa_1900_San_Bernardino_California_CHS-11903_USC_doi_10.25549_slash_chs-m3501.jpg/500px-Urbita_Hot_Springs_circa_1900_San_Bernardino_California_CHS-11903_USC_doi_10.25549_slash_chs-m3501.jpg",
-      "imageAttribution": "California Historical Society/University of Southern California Library, Public domain, via Wikimedia Commons"
+      "imageAttribution": "California Historical Society/University of Southern California Library, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "devils-kitchen-2",
@@ -2302,7 +2578,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Devils_Kitchen_%288552556947%29.jpg/500px-Devils_Kitchen_%288552556947%29.jpg",
-      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "LassenNPS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "On Naval Air Weapons Station China Lake land closed to public access; 1915 survey site."
     },
     {
       "id": "hot-springs-surprise-valley",
@@ -2317,7 +2595,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "little-geysers",
@@ -2332,7 +2612,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (California State Lands Commission) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "the-geysers",
@@ -2349,7 +2631,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Sonoma_Plant_at_The_Geysers_4778.png/500px-Sonoma_Plant_at_The_Geysers_4778.png",
-      "imageAttribution": "Stepheng3, CC0, via Wikimedia Commons"
+      "imageAttribution": "Stepheng3, CC0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "grizzly-spring",
@@ -2364,7 +2648,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-spring-4",
@@ -2381,7 +2667,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg/500px-Aerial_view_of_Grand_Prismatic_%2823428929375%29.jpg",
-      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Yellowstone National Park from Yellowstone NP, USA, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "vallejo-white-sulphur-springs",
@@ -2396,7 +2684,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Blue Rock Springs Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "muir-springs",
@@ -2413,7 +2703,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Lake_Scenes_-_California_-_DPLA_-_aae47aaada8666c4323d67e7af69e930.jpg/500px-Lake_Scenes_-_California_-_DPLA_-_aae47aaada8666c4323d67e7af69e930.jpg",
-      "imageAttribution": "Arnold Snyder, US Forest Service, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Arnold Snyder, US Forest Service, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-spring",
@@ -2430,7 +2722,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/SulphurSpring1963Johnsson.jpg/500px-SulphurSpring1963Johnsson.jpg",
-      "imageAttribution": "RG Johnsson, Public domain, via Wikimedia Commons"
+      "imageAttribution": "RG Johnsson, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "tolenas-springs",
@@ -2447,7 +2741,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/%22Tolenas_Springs_Soda%22_Martinez_News-Gazette%2C_July_26%2C_1884.jpg/500px-%22Tolenas_Springs_Soda%22_Martinez_News-Gazette%2C_July_26%2C_1884.jpg",
-      "imageAttribution": "Wikimedia Commons"
+      "imageAttribution": "Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "pinches-spring",
@@ -2462,7 +2758,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "ward-spring",
@@ -2477,7 +2775,9 @@
         "sierra-nevada",
         "central-california",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "bertrand-ranch-springs",
@@ -2492,7 +2792,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "crohare-spring",
@@ -2507,7 +2809,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "Within a privately managed area (Tri Valley Conservancy Easement) — 1915 survey site, current condition unverified."
     },
     {
       "id": "spring-in-oneill-forebay",
@@ -2522,7 +2826,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (San Luis Reservoir State Recreation Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "zim-zim-spring",
@@ -2537,7 +2843,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "tipton-springs",
@@ -2552,7 +2860,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Eagle Lake Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "warm-spring",
@@ -2569,7 +2879,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Warm_Springs%2C_California.jpg/500px-Warm_Springs%2C_California.jpg",
-      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons"
+      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "corn-spring",
@@ -2587,7 +2899,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Corn_Springs_Rock_Art.jpg/500px-Corn_Springs_Rock_Art.jpg",
-      "imageAttribution": "Michael Dorausch from Venice, USA, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "Michael Dorausch from Venice, USA, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Palm Springs/S. Coast Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "sellicks-springs",
@@ -2602,7 +2916,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Eagle Lake Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "springs",
@@ -2619,7 +2935,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg/500px-Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
-      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "soda-spring",
@@ -2636,7 +2954,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/San_Francisco_Zephyr_with_SP_helper_at_Soda_Springs%2C_December_1980.jpg/500px-San_Francisco_Zephyr_with_SP_helper_at_Soda_Springs%2C_December_1980.jpg",
-      "imageAttribution": "Drew  Jacksich from San Jose, California Republic, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "Drew  Jacksich from San Jose, California Republic, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Springville Veterans Memorial Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "one-shot-mining-co",
@@ -2651,7 +2971,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "boron-spring",
@@ -2665,7 +2987,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "soda-spring-in-cache-formation",
@@ -2680,7 +3004,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "iridat-spring",
@@ -2694,7 +3020,9 @@
       "tags": [
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Little Panoche Valley Conservation Easement land closed to public access; 1915 survey site."
     },
     {
       "id": "sulphur-springs",
@@ -2710,7 +3038,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Radium_Sulphur_Springs_-_Imperial_Valley_Press_El_Centro%2C_California_-_Friday%2C_June_07%2C_1912.jpg/500px-Radium_Sulphur_Springs_-_Imperial_Valley_Press_El_Centro%2C_California_-_Friday%2C_June_07%2C_1912.jpg",
-      "imageAttribution": "Imperial Valley Press, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Imperial Valley Press, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "sheep-creek-spring",
@@ -2728,7 +3058,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/CA_Sheep_Creek_Spring_295172_1985_24000_geo_%28TIF%29.tif/lossy-page1-500px-CA_Sheep_Creek_Spring_295172_1985_24000_geo_%28TIF%29.tif.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Barstow Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "lone-tree-mineral-spring",
@@ -2743,7 +3075,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Rustan land closed to public access; 1915 survey site."
     },
     {
       "id": "salt-grass-springs",
@@ -2758,7 +3092,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mize-spring",
@@ -2773,7 +3109,9 @@
         "kern-county",
         "central-california",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "chance-spring",
@@ -2788,7 +3126,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "davis-soda-spring",
@@ -2803,7 +3143,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "cameta-warm-spring",
@@ -2818,7 +3160,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "warm-spring-2",
@@ -2835,7 +3179,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Warm_Springs%2C_California.jpg/500px-Warm_Springs%2C_California.jpg",
-      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons"
+      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-spring-2",
@@ -2850,7 +3196,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/SulphurSpring1963Johnsson.jpg/500px-SulphurSpring1963Johnsson.jpg",
-      "imageAttribution": "RG Johnsson, Public domain, via Wikimedia Commons"
+      "imageAttribution": "RG Johnsson, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Heather Farms) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "myers-warm-spring",
@@ -2863,7 +3211,9 @@
       "source": "https://pubs.usgs.gov/wsp/0338/report.pdf",
       "tags": [
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Eldorado National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "valley-springs",
@@ -2878,7 +3228,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Valley_Springs%2C_California.JPG/500px-Valley_Springs%2C_California.JPG",
-      "imageAttribution": "Jeffrey Beall, CC BY 3.0, via Wikimedia Commons"
+      "imageAttribution": "Jeffrey Beall, CC BY 3.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "springs-2",
@@ -2895,7 +3247,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg/500px-Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
-      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "soda-station-springs",
@@ -2911,7 +3265,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Mojave National Preserve) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-spring-salt-spring",
@@ -2926,7 +3282,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "bogus-soda-springs",
@@ -2941,7 +3299,9 @@
         "siskiyou",
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "carlsbad-spring",
@@ -2956,7 +3316,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "england-springs",
@@ -2971,7 +3333,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "baker-soda-spring",
@@ -2986,7 +3350,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "napa-vichy-springs",
@@ -3001,7 +3367,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "hildebrande-spring",
@@ -3016,7 +3384,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "newberry-spring",
@@ -3031,7 +3401,9 @@
         "san-bernardino",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "sargent-estate-warm-spring",
@@ -3045,7 +3417,9 @@
       "tags": [
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "warm-spring-3",
@@ -3060,7 +3434,9 @@
         "eastern-sierra",
         "mono-county",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Bodie Mountain Wilderness Study Area) where access may be restricted — 1915 survey site, current condition unverified."
     },
     {
       "id": "napa-rock-soda-spring-phillips-soda",
@@ -3075,7 +3451,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "pine-cone-spring",
@@ -3090,7 +3468,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Boggs Mountain Conservation Easements land closed to public access; 1915 survey site."
     },
     {
       "id": "pothole-spring",
@@ -3105,7 +3485,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Modoc National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "el-encino-springs",
@@ -3119,7 +3501,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Encinos State Historic Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "fouts-springs",
@@ -3134,7 +3518,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Mendocino National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "vallecitos-spring",
@@ -3149,7 +3535,9 @@
         "san-diego",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (El Centro Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "spiers-springs",
@@ -3164,7 +3552,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "chappo-spring",
@@ -3180,7 +3570,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Barstow Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "alameda-warm-springs",
@@ -3195,7 +3587,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Mission Peak Regional Preserve) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "resting-spring",
@@ -3211,7 +3605,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Barstow Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "warm-sulphur-springs",
@@ -3227,7 +3623,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ridgecrest Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "jackson-valley-mud-springs",
@@ -3242,7 +3640,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "spring",
@@ -3257,7 +3657,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "little-hunter-canyon-springs",
@@ -3273,7 +3675,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ridgecrest Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "bad-creek-spring",
@@ -3288,7 +3692,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "spring-2",
@@ -3302,7 +3708,9 @@
       "tags": [
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On Little Panoche Valley Conservation Easement land closed to public access; 1915 survey site."
     },
     {
       "id": "pseudo-complexion-spring",
@@ -3317,7 +3725,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "quigley-soda-spring",
@@ -3332,7 +3742,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mccoy-spring",
@@ -3348,7 +3760,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Palm Springs/S. Coast Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "saratoga-spring",
@@ -3364,7 +3778,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "hot-springs-valley",
@@ -3381,7 +3797,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Saline_Valley_Hot_Springs%2C_HDR_%284619225699%29.jpg/500px-Saline_Valley_Hot_Springs%2C_HDR_%284619225699%29.jpg",
-      "imageAttribution": "Peretz Partensky from San Francisco, USA, CC BY-SA 2.0, via Wikimedia Commons"
+      "imageAttribution": "Peretz Partensky from San Francisco, USA, CC BY-SA 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Lassen Volcanic National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "dos-palmas-spring",
@@ -3397,7 +3815,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Palm Springs/S. Coast Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "sulphur-springs-2",
@@ -3412,7 +3832,9 @@
         "siskiyou",
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Klamath National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "three-dish-warm-spring",
@@ -3427,7 +3849,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Bishop Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "mineral-springs",
@@ -3442,7 +3866,9 @@
         "santa-clara",
         "bay-area",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Alum Rock) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "highland-springs-2",
@@ -3457,7 +3883,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Highland Springs Recreation Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "vichy-springs",
@@ -3472,7 +3900,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "de-luz-warm-springs",
@@ -3486,7 +3916,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "tuscan-springs",
@@ -3503,7 +3935,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Tuscan_Springs_advertising_booklet_cover_%28Cal_State_Chico_Library_Special_Collections%29.jpg/500px-Tuscan_Springs_advertising_booklet_cover_%28Cal_State_Chico_Library_Special_Collections%29.jpg",
-      "imageAttribution": "Tuscan Springs, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Tuscan Springs, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mclear-warm-springs",
@@ -3517,7 +3951,9 @@
       "tags": [
         "north-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Plumas National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "abbott-mine",
@@ -3532,7 +3968,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ukiah Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "springs-3",
@@ -3550,7 +3988,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg/500px-Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
-      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "high-rock-spring",
@@ -3565,7 +4005,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Eagle Lake Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "table-mountain-spring",
@@ -3580,7 +4022,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mono-basin-warm-springs",
@@ -3595,7 +4039,9 @@
         "eastern-sierra",
         "mono-county",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (California State Lands Commission) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "pan-hot-springs",
@@ -3610,7 +4056,9 @@
         "san-bernardino",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "mark-west-springs",
@@ -3625,7 +4073,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "los-guilicos-warm-springs",
@@ -3640,7 +4090,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "rocky-point-springs",
@@ -3655,7 +4107,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Route_Across_the_Rocky_Mountains_with_a_Description_of_Oregon_and_California.djvu/page1-500px-Route_Across_the_Rocky_Mountains_with_a_Description_of_Oregon_and_California.djvu.jpg",
-      "imageAttribution": "Overton Johnson and William H. Winter, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Overton Johnson and William H. Winter, Public domain, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Golden Gate National Recreation Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "bare-ranch-spring",
@@ -3670,7 +4124,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "little-caliente-spring",
@@ -3686,7 +4142,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Little_caliente_%282734000882%29.jpg/500px-Little_caliente_%282734000882%29.jpg",
-      "imageAttribution": "snapper from Ventura County, CA, USA, CC BY 2.0, via Wikimedia Commons"
+      "imageAttribution": "snapper from Ventura County, CA, USA, CC BY 2.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "travertine-springs",
@@ -3702,7 +4160,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "carneros-spring",
@@ -3717,7 +4177,9 @@
         "kern-county",
         "central-california",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "big-soda-spring",
@@ -3732,7 +4194,9 @@
         "mendocino",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "fish-springs",
@@ -3746,7 +4210,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "On tribal land — access requires permission; 1915 survey site."
     },
     {
       "id": "shoshone-spring",
@@ -3762,7 +4228,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Amargosa South Area of Critical Environmental Concern) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "essex-springs",
@@ -3777,7 +4245,9 @@
         "modoc",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Applegate Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "aetna-springs",
@@ -3794,7 +4264,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Aetna_Springs_Resort.jpg/500px-Aetna_Springs_Resort.jpg",
-      "imageAttribution": "Anthonysthwd, CC BY-SA 4.0, via Wikimedia Commons"
+      "imageAttribution": "Anthonysthwd, CC BY-SA 4.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "bainter-spring",
@@ -3810,7 +4282,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Ridgecrest Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "santa-ysabel-springs-sulphur-spr",
@@ -3825,7 +4299,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "tylers-bath-spring",
@@ -3840,7 +4316,9 @@
         "san-bernardino",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Cucamonga B Roadless Area) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "agua-tibia-spring",
@@ -3854,7 +4332,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "warm-spring-4",
@@ -3870,7 +4350,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Warm_Springs%2C_California.jpg/500px-Warm_Springs%2C_California.jpg",
-      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons"
+      "imageAttribution": "Z3lvs, CC0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Angeles National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "keane-wonder-spring",
@@ -3886,7 +4368,9 @@
         "desert",
         "remote",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Death Valley National Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "springs-at-tecolote-tunnel",
@@ -3900,7 +4384,9 @@
       "tags": [
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Padres National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "riviera-beach-spring",
@@ -3915,7 +4401,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "dirty-socks-hot-spring",
@@ -3933,7 +4421,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Dirty_Socks_Hot_Spring.jpg/500px-Dirty_Socks_Hot_Spring.jpg",
-      "imageAttribution": "Eeekster, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Eeekster, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Owens Lake Area of Critical Environmental Concern) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "newman-springs",
@@ -3950,7 +4440,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Newman_Springs%2C_Lake_Cty%2C_CA_USGS_topo_map.png",
-      "imageAttribution": "Wikimedia Commons"
+      "imageAttribution": "Wikimedia Commons",
+      "access": "likely-public",
+      "accessNote": "On public land (Berryessa Snow Mountain National Monument) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "whitmore-hot-springs",
@@ -3965,7 +4457,9 @@
         "eastern-sierra",
         "sierra-nevada",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Los Angeles Department of Water and Power) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "pecho-warm-springs",
@@ -3980,7 +4474,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Montaña de Oro State Park) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "spring-3",
@@ -3996,7 +4492,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg/500px-Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
-      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons"
+      "imageAttribution": "Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "fairview-hot-spring",
@@ -4012,7 +4510,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Fairview%2C_Orange_County%2C_California_-_1900.jpg/500px-Fairview%2C_Orange_County%2C_California_-_1900.jpg",
-      "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+      "imageAttribution": "USGS, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "byron-hot-springs",
@@ -4029,7 +4529,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Byron_Hot_Springs%2C_pre_1905.jpg/500px-Byron_Hot_Springs%2C_pre_1905.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "canyon-spring",
@@ -4045,7 +4547,9 @@
         "desert",
         "socal",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Palm Springs/S. Coast Field Office) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "gordon-warm-springs",
@@ -4060,7 +4564,9 @@
         "sonoma",
         "north-bay",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "st-helena-white-sulphur-spring",
@@ -4077,7 +4583,9 @@
         "usgs-wsp338"
       ],
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/White_sulphur_springs_hotel_c1865.jpg/500px-White_sulphur_springs_hotel_c1865.jpg",
-      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+      "imageAttribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "paraiso-springs-sulphur-spring",
@@ -4091,7 +4599,9 @@
       "tags": [
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "dolans-hot-spring",
@@ -4105,7 +4615,9 @@
       "tags": [
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Landels-Hill Big Creek Reserve) where access may be restricted — 1915 survey site, current condition unverified."
     },
     {
       "id": "newsom-springs",
@@ -4120,7 +4632,9 @@
         "slo",
         "central-coast",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-private",
+      "accessNote": "No public-land record at this location — likely on private land; 1915 survey site, current condition unverified."
     },
     {
       "id": "spring-4",
@@ -4135,7 +4649,9 @@
         "lassen",
         "northeast-ca",
         "usgs-wsp338"
-      ]
+      ],
+      "access": "likely-public",
+      "accessNote": "On public land (Plumas National Forest) per USGS land records — 1915 survey site, current condition unverified."
     },
     {
       "id": "above-diamond",
