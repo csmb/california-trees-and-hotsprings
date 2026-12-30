@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const WIKI_URL =
   "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_ghost_towns_in_California&prop=text&format=json&formatversion=2";
-const UA = "california-companion ghost-towns/1.0 (christophersbunting@gmail.com)";
+const UA = "california-companion ghost-towns/1.0";
 
 function decodeEntities(s) {
   return s
